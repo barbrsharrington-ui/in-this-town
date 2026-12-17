@@ -1,0 +1,5 @@
+node_modules
+dl
+work
+__pycache__
+package*.json

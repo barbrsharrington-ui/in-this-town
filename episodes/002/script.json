@@ -1,0 +1,15 @@
+{"title":"In This Town, Every Lie Makes It Rain On You","twist":"but","speed":0.88,"tail":1.5,"shots":[
+{"id":"hook","lines":[{"t":"In this town, every lie you tell puts a rain cloud over your head."}]},
+{"id":"drizzle","lines":[{"t":"A little lie, and you get a drizzle."}]},
+{"id":"zap","lines":[{"t":"A big lie, and you get lightning."}]},
+{"id":"mayor","lines":[{"t":"Our mayor hasn't been dry in nine years.","gap":0.3}]},
+{"id":"class","lines":[{"t":"And nobody cheats at school, because you can't hand in a soggy test."}]},
+{"id":"loaf","lines":[{"t":"Last week, my dad told my mom he loved her meatloaf.","gap":0.15}]},
+{"id":"flood","lines":[{"t":"We had to swim to the fridge.","gap":0.4}]},
+{"id":"me","lines":[{"t":"Me? I never lie. I've been dry my whole life."}]},
+{"id":"wake","lines":[{"t":"But last night, thunder woke me up, and it was coming from inside the house.","gap":0.15}]},
+{"id":"door","lines":[{"t":"So I opened my parents' door.","gap":0.3}]},
+{"id":"parents","lines":[{"t":"They were sitting on the bed, soaking wet.","gap":0.25}]},
+{"id":"dadcu","lines":[{"t":"My dad smiled, and said,","gap":0.08},{"t":"Everything's fine. Go back to sleep, son.","who":"dad","gap":0.35}]},
+{"id":"end","lines":[{"t":"And the lightning hit right when he said, son.","gap":0.1}]}],
+"sfx":[["pop","hook+0.8",1],["rain","hook+0.8",1.6,0.5],["rain","drizzle+0",2.4,0.3],["thunder","@lightning",1],["rain","zap+0",2.2,0.7],["rain","mayor+0",2.5,0.8],["rain","class+0",3.6,0.5],["pop","loaf+1.9",1],["rain","loaf+1.9",1.3,0.8],["splash","flood+0.05",0.9],["bubble","flood+0.3",0.6],["thunder","wake+0.15",0.9],["thunder","door+0.5",0.6],["creak","door+0.7",0.6],["rain","parents+0",8,0.6],["thunder","@son",1.1],["thunder","end+0.9",1.1],["rain","end+0",4,0.35]]}
