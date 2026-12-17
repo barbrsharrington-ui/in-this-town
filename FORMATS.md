@@ -21,8 +21,6 @@ The owner wants variety: real stories with characters and stakes, not just "a ru
 
 Openers change with the place: "In this city", "On this island", "In this castle", "At this camp", "On this moon base", "In this village", "In this town".
 
-With four videos a day: four different types and four different main places each day, at most one strange rule and one meme story a day.
-
 ## Places: change them too
 The owner wants different environments, not only the town or the village. Pick the place that makes the story funnier or scarier, and do not use the same main place in two videos in a row. Move between two or three places inside a story when it helps. All places are in PLACES.md.
 
