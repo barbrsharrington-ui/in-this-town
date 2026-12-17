@@ -1,3 +1,4 @@
+import PLACES,{PX} from './places.js';
 import {tex as TX_,T,TX,M,mat,box,cyl,sph,grp,sign,person,house,tree,lamp,hall,car,rim,burst,cracks,win,rnd,seed,cl,lerp,ss,back} from './town.js';
 const Q='./episodes/'+new URLSearchParams(location.search).get('ep');
 const TM=await(await fetch(Q+'/timing.json')).json();await document.fonts.load('800 80px Montserrat');await document.fonts.ready;
@@ -58,6 +59,9 @@ const word=(w,n=0)=>{const m=TM.words.filter(q=>q[0].toLowerCase()==w);return m[
 const day=(on)=>{};
 function lit(mode,x=0,z=0){if(mode=='day'){sun.color.set('#ffd6a0');sun.intensity=3.6;hemi.color.set('#cfe2ff');hemi.groundColor.set('#c2987a');hemi.intensity=1.7;fill.intensity=0;sun.position.set(x-34,42,z+36);ext(34)}
  else if(mode=='in'){sun.color.set('#ffe2bd');sun.intensity=2.2;hemi.color.set('#fff3e2');hemi.groundColor.set('#d0a27c');hemi.intensity=1.9;fill.color.set('#ffd9a8');fill.intensity=30;fill.position.set(x,9,3);sun.position.set(x+9,26,z+22);ext(16)}
+ else if(mode=='snow'){sky.material.color.set('#dbeaff');S.fog.color.set('#dfeaf8');sun.color.set('#fff1dc');sun.intensity=2.7;hemi.color.set('#e3eeff');hemi.groundColor.set('#b9c9e2');hemi.intensity=1.5;fill.intensity=0;sun.position.set(x-34,40,z+36);ext(34)}
+ else if(mode=='noon'){S.fog.color.set('#d5ecf7');sky.material.color.set('#eaf6ff');sun.color.set('#fff4dd');sun.intensity=3.6;hemi.color.set('#d5ecff');hemi.groundColor.set('#cdb48c');hemi.intensity=1.7;fill.intensity=0;sun.position.set(x-26,50,z+30);ext(34)}
+ else if(mode=='space'){sky.material.color.set('#0a0c1e');S.fog.color.set('#14162c');sun.color.set('#fff6e8');sun.intensity=3.4;hemi.color.set('#8ea2e8');hemi.groundColor.set('#6a6880');hemi.intensity=.95;fill.intensity=0;sun.position.set(x-36,34,z+34);ext(34)}
  else if(mode=='moon'){sky.material.color.set('#2f3f7d');S.fog.color.set('#2c3563');sun.color.set('#a9bcff');sun.intensity=2;hemi.color.set('#8fa0ea');hemi.groundColor.set('#4d4a6a');hemi.intensity=1.35;fill.color.set('#ffb05c');fill.intensity=120;fill.position.set(x+5,6,z+9);sun.position.set(x-26,44,z+34);ext(34)}
  else if(mode=='dark'){sun.color.set('#8fa6ff');sun.intensity=1.5;hemi.color.set('#8f9ae0');hemi.groundColor.set('#5b4c70');hemi.intensity=1.25;fill.color.set('#ffb877');fill.intensity=42;fill.position.set(x+5,6,8);sun.position.set(x+8,22,z+20);ext(16)}
  else{sun.color.set('#a9b4ff');sun.intensity=1.3;hemi.color.set('#a7a9e6');hemi.groundColor.set('#8a7088');hemi.intensity=2.1;fill.color.set('#ffc98c');fill.intensity=230;fill.position.set(x+4,7,9);sun.position.set(x+10,24,z+20);ext(16)}
@@ -109,16 +113,17 @@ const mon=(()=>{const g=grp(S),f=mat(TX_(256,256,g=>{g.fillStyle='#6a4fb0';g.fil
 const mini=pr('mini',grp(S));{const h=hut(mini,0,0,0,'#d9b48c','#8e5a34');h.scale.setScalar(.8)}
 const bowl=pr('bowl',grp(S));cyl(bowl,1,.6,.7,'#f3efe6',0,.35,0,26);cyl(bowl,.9,.9,.08,'#e08a2e',0,.68,0,26);for(let i=0;i<4;i++)sph(bowl,.13,['#6dab44','#fff3c8'][i%2],Math.cos(i*1.6)*.5,.74,Math.sin(i*1.6)*.5);
 const ntable=pr('ntable',grp(S));box(ntable,5.6,.3,2.6,'#a9713f',0,2.6,0,.1);for(const a of[-1,1])for(const b of[-1,1])box(ntable,.35,2.5,.35,'#8a5a30',a*2.4,1.25,b*.9);
+const PL=PLACES({T,TX,M,mat,tex:TX_,box,cyl,sph,grp,sign,tree,lamp,car,win,rnd,S});for(const k in PX)ROOMS[k]=PL[k];const OPEN=new Set(['out','village',...Object.keys(PX)]);
 let EP;
 let this_;const O=document.createElement('canvas');O.width=W;O.height=H;document.body.append(O);const g=O.getContext('2d',{willReadFrequently:false}),sm=document.createElement('canvas');sm.width=135;sm.height=240;const sg=sm.getContext('2d');
 const vg=g.createRadialGradient(W/2,H*.48,H*.32,W/2,H*.5,H*.68);vg.addColorStop(0,'rgba(40,15,5,0)');vg.addColorStop(1,'rgba(40,15,5,.36)');
 window.frame=(t,q=.93)=>{this_=TM.shots.find(s=>t<s.b)||TM.shots.at(-1);const u=t-this_.a;for(const p of all)p.root.visible=false;for(const k in PR)PR[k].visible=false;cake.rotation.z=0;bricks.rotation.z=0;
- const set=EP.sets[this_.id]||'out';flash=0;sky.material.color.set('#fff');S.fog.color.set('#ffd9a6');out.visible=set=='out';sky.visible=set=='out'||set=='village';for(const k in ROOMS)ROOMS[k].visible=k==set;KP.visible=false;S.background=new T.Color('#2a1d18');
+ const set=EP.sets[this_.id]||'out';flash=0;sky.material.color.set('#fff');S.fog.color.set('#ffd9a6');out.visible=set=='out';sky.visible=OPEN.has(set);for(const k in ROOMS)ROOMS[k].visible=k==set;KP.visible=false;S.background=new T.Color('#2a1d18');
  EP.shots[this_.id](u,t,this_);sky.position.copy(cam.position);R.render(S,cam);
  g.globalCompositeOperation='source-over';g.globalAlpha=1;g.drawImage(R.domElement,0,0);sg.filter='blur(4px) brightness(.9)';sg.drawImage(R.domElement,0,0,135,240);g.globalCompositeOperation='screen';g.globalAlpha=.2;g.imageSmoothingQuality='high';g.drawImage(sm,0,0,W,H);g.globalCompositeOperation='source-over';g.globalAlpha=1;g.fillStyle=vg;g.fillRect(0,0,W,H);if(flash>0){g.fillStyle=`rgba(235,242,255,${Math.min(.85,flash)})`;g.fillRect(0,0,W,H)}
  const i=TM.words.findIndex((w,j)=>t>=w[1]-.02&&t<Math.min(TM.words[j+1]?.[1]-.02||99,w[2]+.35));if(i>=0){const w=TM.words[i],k=.82+.18*back((t-w[1]+.03)/.1);g.save();g.translate(W/2,H*.665);g.scale(k,k);g.font='800 96px Montserrat';g.textAlign='center';g.textBaseline='middle';g.lineJoin='round';g.lineWidth=20;g.strokeStyle='#000';g.strokeText(w[0],0,0);g.fillStyle='#fff';g.fillText(w[0],0,0);g.restore()}
  return O.toDataURL('image/jpeg',q)};
 
 
-const API={cam,VX,hut,board,cape,mon,sky,rim,T,TX,M,mat,box,cyl,sph,grp,sign,person,house,tree,lamp,hall,car,burst,win,rnd,cl,lerp,ss,back,S,out,ROOMS,KP,PR,put,C,lit,rain,zap,at,TM,cast:{hero,mom,pa,teach,biz,pink,guy,dad,wife,mayor,k1,k2,k3,g1,g2,old,tina,gus,gramps},all,b1,b2,b3,trail,many,cake,scale,read,leaves,desk};
+const API={cam,PX,PL,VX,hut,board,cape,mon,sky,rim,T,TX,M,mat,box,cyl,sph,grp,sign,person,house,tree,lamp,hall,car,burst,win,rnd,cl,lerp,ss,back,S,out,ROOMS,KP,PR,put,C,lit,rain,zap,at,TM,cast:{hero,mom,pa,teach,biz,pink,guy,dad,wife,mayor,k1,k2,k3,g1,g2,old,tina,gus,gramps},all,b1,b2,b3,trail,many,cake,scale,read,leaves,desk};
 EP=(await import(Q+'/shots.js')).default(API);window.ready=1;

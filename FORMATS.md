@@ -19,7 +19,10 @@ The owner wants variety: real stories with characters and stakes, not just "a ru
 | Strange rule | the classic "In this town" rule, used sparingly |
 | Part 2 | continue a story that did well or ended on a cliffhanger (003 can continue) |
 
-Openers can change: "In this village", "In this school", "On this island", "In this town".
+Openers change with the place: "In this city", "On this island", "In this castle", "At this camp", "On this moon base", "In this village", "In this town".
+
+## Places: change them too
+The owner wants different environments, not only the town or the village. Pick the place that makes the story funnier or scarier, and do not use the same main place in two videos in a row. Move between two or three places inside a story when it helps. All places are in PLACES.md.
 
 ## Memes
 - Search the web for what is trending THIS week with kids and teens; old memes look cringe. One or two per video, as a joke that still works if you do not know the meme.
@@ -38,3 +41,10 @@ Openers can change: "In this village", "In this school", "On this island", "In t
 - The lighthouse only turns on when someone is lying about going home. (Mystery)
 - The monster under my bed is hiding from something. (Spooky)
 - The scoreboard reaches zero. (Part 2 of 003)
+- Every building in this city has a floor 13 button. Mine lights up by itself. (Spooky, city)
+- The king picks a new king every Tuesday, and today he picked me. (Village adventure, castle)
+- The island's treasure map is drawn fresh every morning, by someone nobody has met. (Mystery, island)
+- The roller coaster counts its riders. It always comes back with one more. (Spooky, park)
+- Moon base pizza delivery takes nine years. Mine just arrived, and I never ordered one. (Mystery, moonbase)
+- The snowman at the end of our street is one step closer every morning, and he's bringing homework. (Spooky and funny, snow)
+- Camp has one rule: never roast the last marshmallow. (Strange rule, camp)

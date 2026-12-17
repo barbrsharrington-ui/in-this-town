@@ -1,0 +1,17 @@
+# Places
+Set name goes in `sets` in shots.js, for example `sets:{hook:'city'}`. `const X=PX.city` gives the centre; stand people near (X+dx, 0, 0..6) facing +z and put the camera at about z=16..26. Pass PX and PL in from the API. `episodes/places/shots.js` is a working tour of every outdoor place (`python3 make.py places sheet 0.5 1.5 ...`).
+
+| Set | What is there | Light |
+|---|---|---|
+| out (no name needed) | the town: street, houses, school, town hall | day, moon |
+| village (VX) | plaza, huts, well, woods, scoreboard | day, moon |
+| city | road with crossing at z=-2, towers; pizza and book shops on the left pavement (x=-17), arcade and donuts on the right, traffic lights, cars | noon, day, moon |
+| island | beach, palms, hut, sailboat, open treasure chest at (6.6,-4), sea, volcano | noon, day, moon |
+| snow | cabins, pines, frozen pond at (-9,-9), snowman at (8.5,-3); call PL.snowfall(u) | snow, moon |
+| moonbase | craters, domes, rocket at (8.5,-6), planet and stars | space |
+| camp | tents, campfire at (0,-1.5), log seats, lake, forest; call PL.flicker(u) | moon, day |
+| castle | courtyard, throne at z=-19 on a red carpet, towers, gate, banners | day, moon |
+| park | ferris wheel, coaster, popcorn, prizes, tickets and ice cream stalls, balloons; call PL.spin(u) | noon, day, moon |
+| kitchen, night, bedroom, classroom, hall | indoor rooms at x=1000, 1100, 1200, 1300, 1400 | in, night, dark |
+
+New place: add a block to places.js the same way (own x, at least 1000 from the others), add its x to PX, draw it, look at it, then add a row here.
