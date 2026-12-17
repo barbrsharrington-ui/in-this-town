@@ -1,7 +1,7 @@
 """python3 make.py EP voice | still | sheet | render | join   (see GUIDE.md)"""
 import sys,json,re,os,subprocess as sp,difflib,numpy as np
 H=os.path.dirname(os.path.abspath(__file__));os.chdir(H);ep,cmd=sys.argv[1:3];E=f'episodes/{ep}';W=f'work/{ep}';os.makedirs(W,exist_ok=True);J=json.load(open(E+'/script.json'))
-VO={'hero':dict(sid=5,speed=1.0,up=1.3),'mom':dict(sid=0,speed=1.08),'dad':dict(sid=7,speed=1.0),'girl':dict(sid=1,speed=1.1),'old':dict(sid=9,speed=.95),'mayor':dict(sid=6,speed=1.0)}
+VO={'hero':dict(sid=5,speed=1.0,up=1.3),'mom':dict(sid=0,speed=1.08),'dad':dict(sid=7,speed=1.0),'girl':dict(sid=1,speed=1.1),'old':dict(sid=9,speed=.95),'mayor':dict(sid=6,speed=1.0),'monster':dict(sid=9,speed=1.15,up=.86)}
 nz=lambda s:re.sub(r"[^a-z0-9']","",s.lower())
 def voice():
     from st import gen,SR;from asr import words as asr;import soundfile as sf;from scipy.signal import resample_poly
