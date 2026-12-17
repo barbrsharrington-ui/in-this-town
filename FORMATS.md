@@ -31,7 +31,7 @@ The owner wants different environments, not only the town or the village. Pick t
 ## Length
 35-65 seconds, 100-165 words, up to 18 shots, a new picture every 2-3 seconds. Longer is fine only if every line earns it.
 
-## Idea bank (cross out when used)
+## Idea bank (ChatGPT has this same list for its videos: do not use these for the 6 AM video, invent new ones)
 - Everybody in hero school gets a sidekick. Mine is a goose, and the goose ranks higher than me. (Powers)
 - The village well answers one question a year. This year it asked one. (Village adventure)
 - There are 24 kids in our class photo. There are 23 kids in our class. (Spooky)
