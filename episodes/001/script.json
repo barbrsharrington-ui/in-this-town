@@ -1,13 +1,15 @@
 {
- "voice": "am_fenrir",
- "speed": 1.25,
+ "title": "In This Town, Every Secret Makes You Heavier",
+ "twist": "but",
+ "speed": 1.0,
  "tail": 1.3,
  "shots": [
   {
    "id": "hook",
    "lines": [
     {
-     "t": "In this town, every secret you keep makes you heavier."
+     "t": "In this town, every secret you keep makes you heavier.",
+     "gap": 0.1
     }
    ]
   },
@@ -15,7 +17,8 @@
    "id": "crack",
    "lines": [
     {
-     "t": "A little secret, and your shoes crack the sidewalk."
+     "t": "A little secret, and your shoes crack the sidewalk.",
+     "gap": 0.1
     }
    ]
   },
@@ -23,7 +26,8 @@
    "id": "knees",
    "lines": [
     {
-     "t": "A big secret, and you sink up to your knees."
+     "t": "A big secret, and you sink up to your knees.",
+     "gap": 0.1
     }
    ]
   },
@@ -35,7 +39,8 @@
      "gap": 0.05
     },
     {
-     "t": "The last guy who tried fell through the kitchen floor."
+     "t": "The last guy who tried fell through the kitchen floor.",
+     "gap": 0.1
     }
    ]
   },
@@ -43,7 +48,8 @@
    "id": "scale",
    "lines": [
     {
-     "t": "Married couples weigh each other every night, just to check."
+     "t": "Married couples weigh each other every night, just to check.",
+     "gap": 0.1
     }
    ]
   },
@@ -64,7 +70,8 @@
    "id": "school",
    "lines": [
     {
-     "t": "Me? I'm the lightest kid in school, because I tell everybody everything."
+     "t": "Me? I'm the lightest kid in school, because I tell everybody everything.",
+     "gap": 0.1
     }
    ]
   },
@@ -113,9 +120,8 @@
     },
     {
      "t": "Honey, it's not your secret. It's about you.",
-     "v": "af_heart",
-     "s": 1.0,
-     "gap": 0.3
+     "gap": 0.3,
+     "who": "mom"
     }
    ]
   },
@@ -128,11 +134,46 @@
     },
     {
      "t": "And every single neighbor was sinking too.",
-     "s": 1.05,
      "gap": 0.1
     }
    ]
   }
  ],
- "pitch": 1.28
+ "sfx": [
+  [
+   "thud",
+   "hook+0.75",
+   1
+  ],
+  [
+   "crack",
+   "hook+0.75",
+   1
+  ],
+  [
+   "thud",
+   "crack+0.95",
+   0.7
+  ],
+  [
+   "thud",
+   "@fell",
+   1.1
+  ],
+  [
+   "crack",
+   "@fell",
+   1
+  ],
+  [
+   "thud",
+   "@straight",
+   1.2
+  ],
+  [
+   "thud",
+   "street+1.4",
+   0.4
+  ]
+ ]
 }
