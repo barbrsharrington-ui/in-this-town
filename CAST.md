@@ -1,0 +1,31 @@
+# Cast, voices, music, effects
+Use any name from `cast` in shots.js (built only when you ask for it): `const {goose,moose,zuri}=cast`. Line-up pictures: `python3 make.py cast sheet 1 3 5 7 ...`
+
+## People (methods: at idle walk run talk ex look wave point cheer think hips arms hold scared sit)
+| Name | Who | Name | Who |
+|---|---|---|---|
+| zuri | girl, big afro, star shirt, backpack | kai | spiky hair, striped teal shirt |
+| pip | tiny freckled kid, orange curls | rosa | girl with braids |
+| moose | huge bearded lumberjack | dot | small stern granny, purple |
+| slim | tall thin man, top hat | chef | round chef, moustache |
+| knight, king, queen, wizard | castle folk | pirate, viking, ninja | adventurers |
+| diver, astro | diver, astronaut | detective, nerdy | clue hunters |
+| rocker, gamer, hoodie | mohawk, headset, dark hood | farmer, coach, nan | dungarees, track suit, apron |
+| twinA, twinB | twins, blue and red hat | skelly, vamp | spooky |
+| hero, mom, pa, teach, mayor, k1-k3, tina, gus, gramps ... | the old cast | mon, yeti, swamp | giants, see episode 003 |
+New person in one line: `person(S,{shirt,pants,hair,skin,style,hat,hc,gear:[],pattern,pc,w,h,head,freck,lash,glasses,stache,patch})` then `all.push(it)`.
+style: messy short long bun pony bald afro spiky mohawk bob braids curly none. hat: cap beanie crown wizard chef pirate helmet viking space ninja hood headset top party. gear: backpack apron armor beard scarf belt robe tank. pattern: stripes bars check dots stars. w/h = width and height (0.65 kid to 1.35 giant).
+## Animals and creatures (same methods; birds and dragons also flap)
+goose chicken duck penguin owl crow · cat blackcat dog fox raccoon goat pig bear · robo rusty (robots) · slime pinkslime ghost · alien bluealien · dragon reddragon
+Recolour one: `BE.critter(S,{fur,belly,ears:'cat|flop|round|side',tail:'long|bushy|curl|stub',horns,mask,s})`, `BE.bird`, `BE.robot`, `BE.blob`, `BE.alien`, `BE.dragon`. `all.push(it)`. Animals are short: put the camera lower and closer.
+## Faces: ex(kind, brow)
+smile flat sad worry shock talk grin laugh angry cry sus sleepy smug wow; brow flat sad mad up. `look(x,y)` turns the eyes (-1..1), call it before ex. `talk(u)` moves the mouth with the real voice, so use it on whoever is speaking in that shot.
+## Voices ("narrator" in script.json, or "who" on a line)
+hero (the first male narrator), teen, calm, deep, dad, mayor, pirate, old (men) · zoe, lady, girl, mom, queen, granny (women) · kid, tiny · goose, robot, alien, ghost, radio, giant, monster. Everyone but the narrator gets their own caption colour.
+## Music ("music" in script.json)
+lofi, bouncy, sneaky, spooky, epic, space, desert. The tune is different for every episode number.
+## New sounds
+honk boing sparkle fail knock gong laser magic, and with a length like rain: drumroll cheer
+## Effects (FX, call every frame they should show) and camera
+FX.flame(t,x,y,z,yaw,len,pitch,width) · FX.blaze(t,x,y,z,size) · FX.smoke · FX.sparkle · FX.confetti · FX.hearts · FX.ice(x,y,z,w,h,d)
+shake(u,when,strength) for hits · cut(u) whip-pan at the start of a shot · post.grade(contrast,saturation,lift) · post.blur(0..1.5) background blur · "pop":[words] in script.json makes those caption words yellow

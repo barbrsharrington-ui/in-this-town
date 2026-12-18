@@ -1,0 +1,18 @@
+{"title":"A Dragon Applied to Be a Firefighter","narrator":"calm","music":"bouncy","twist":"but","speed":0.97,"tail":1.5,"pop":["dragon","firefighter","fire","frozen","toast","ice"],"shots":[
+{"id":"hook","lines":[{"t":"A dragon just applied to be a firefighter.","gap":0.15}]},
+{"id":"desk","lines":[{"t":"I asked, what is your biggest skill?","gap":0.1},{"t":"Fire!","who":"kid","gap":0.25}]},
+{"id":"hire","lines":[{"t":"Nobody else applied, so I gave him a helmet. His name is Toast."}]},
+{"id":"sneeze","lines":[{"t":"On Monday, Toast sneezed. We had to put out the fire truck.","gap":0.15}]},
+{"id":"tree","lines":[{"t":"On Tuesday, he saved a cat from a tree. The cat is fine.","gap":0.3}]},
+{"id":"notree","lines":[{"t":"There is no more tree.","gap":0.25}]},
+{"id":"helmet","lines":[{"t":"So on Wednesday, I took his helmet back.","gap":0.1},{"t":"But I was helping.","who":"kid","gap":0.35}]},
+{"id":"storm","lines":[{"t":"That night, a storm hit. The hoses froze. The truck froze."}]},
+{"id":"me","lines":[{"t":"I froze.","gap":0.3}]},
+{"id":"nobody","lines":[{"t":"We were trained to fight fire. Nobody ever trained us to fight ice.","gap":0.2}]},
+{"id":"light","lines":[{"t":"Then I saw one tiny light, walking through the snow."}]},
+{"id":"breath","lines":[{"t":"Toast took the biggest breath of his life.","gap":0.9}]},
+{"id":"warm","lines":[{"t":"And he melted the whole town. Very, very gently.","gap":0.2}]},
+{"id":"back","lines":[{"t":"I gave him his helmet back. He cried, and we had to put that out too.","gap":0.2}]},
+{"id":"door","lines":[{"t":"This morning, somebody new applied."}]},
+{"id":"end","lines":[{"t":"I asked, what is your biggest skill?","gap":0.3},{"t":"Snow.","who":"giant","gap":0.2}]}],
+"sfx":[["boing","hook+0.5",0.8],["thud","hook+0.3",0.6],["whoosh","@fire:0",0.9,1],["pop","hire+1.6",0.9],["sparkle","hire+2",0.5],["whoosh","sneeze+1.1",0.9,1.1],["crack","sneeze+1.5",0.8],["pop","tree+1.8",0.8],["fail","notree+0.5",0.45],["creak","helmet+0.8",0.4],["whoosh","storm+0",2.4,0.6],["crack","@froze:0",0.8],["crack","@froze:1",0.9],["crack","@froze:2",1],["ding","me+0.1",0.5],["whoosh","nobody+0",3,0.3],["step","light+0.5",0.8],["step","light+1.1",0.8],["step","light+1.7",0.8],["riser","breath+0.8",1.6,1],["whoosh","warm+0",2.6,1.1],["magic","warm+0.8",0.5],["cheer","back+0.1",1.6,0.7],["whoosh","back+2.4",0.6,0.7],["knock","door+0.2",1],["thud","door+1.3",1],["drumroll","end+1.3",0.8,0.4],["thud","@snow:1",1.2],["gong","@snow:1",0.5]]}

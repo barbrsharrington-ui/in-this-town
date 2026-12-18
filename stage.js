@@ -1,4 +1,4 @@
-import PLACES,{PX} from './places.js';
+import PLACES,{PX} from './places.js';import PLACES2,{PX2} from './places2.js';import FXM from './fx.js';Object.assign(PX,PX2);
 import {tex as TX_,T,TX,M,mat,box,cyl,sph,grp,sign,person,house,tree,lamp,hall,car,rim,burst,cracks,win,rnd,seed,cl,lerp,ss,back,LIPS} from './town.js';
 import * as BE from './beasts.js';
 import {makePost} from './post.js';
@@ -7,7 +7,7 @@ const Q='./episodes/'+new URLSearchParams(location.search).get('ep');
 const TM=await(await fetch(Q+'/timing.json')).json();await document.fonts.load('800 80px Montserrat');await document.fonts.ready;
 const W=1080,H=1920,R=new T.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});R.setSize(W,H,false);R.shadowMap.enabled=true;R.shadowMap.type=T.PCFShadowMap;R.toneMapping=T.ACESFilmicToneMapping;R.toneMappingExposure=.98;
 const S=new T.Scene(),cam=new T.PerspectiveCamera(42,W/H,.2,600);
-const hemi=new T.HemisphereLight('#cfe2ff','#b98d6a',1.75),sun=new T.DirectionalLight('#ffd9a0',3.5);S.add(hemi,sun,sun.target);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.bias=-.0006;sun.shadow.normalBias=.05;sun.shadow.radius=3;
+cam.layers.enable(1);const hemi=new T.HemisphereLight('#cfe2ff','#b98d6a',1.75),sun=new T.DirectionalLight('#ffd9a0',3.5);S.add(hemi,sun,sun.target);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);sun.shadow.bias=-.0006;sun.shadow.normalBias=.05;sun.shadow.radius=3;
 {const pm=new T.PMREMGenerator(R);S.environment=pm.fromScene(new RoomEnvironment(),.04).texture;S.environmentIntensity=.15}
 const rimL=new T.DirectionalLight('#bcd8ff',1.5);S.add(rimL,rimL.target);
 const fill=new T.PointLight('#ffd9a8',0,60,1.2);S.add(fill);
@@ -65,12 +65,15 @@ const day=(on)=>{};
 function lit(mode,x=0,z=0){if(mode=='day'){sun.color.set('#ffd6a0');sun.intensity=4.1;hemi.color.set('#cfe2ff');hemi.groundColor.set('#c2987a');hemi.intensity=1.35;fill.intensity=0;sun.position.set(x-34,42,z+36);ext(34)}
  else if(mode=='in'){sun.color.set('#ffe2bd');sun.intensity=2.2;hemi.color.set('#fff3e2');hemi.groundColor.set('#d0a27c');hemi.intensity=1.9;fill.color.set('#ffd9a8');fill.intensity=30;fill.position.set(x,9,3);sun.position.set(x+9,26,z+22);ext(16)}
  else if(mode=='snow'){sky.material.color.set('#dbeaff');S.fog.color.set('#dfeaf8');sun.color.set('#fff1dc');sun.intensity=2.7;hemi.color.set('#e3eeff');hemi.groundColor.set('#b9c9e2');hemi.intensity=1.5;fill.intensity=0;sun.position.set(x-34,40,z+36);ext(34)}
+ else if(mode=='sea'){sky.material.color.set('#1f7fa8');S.fog.color.set('#2a8fb5');sun.color.set('#c9f4ff');sun.intensity=2.6;hemi.color.set('#8fe0ff');hemi.groundColor.set('#5a8f8a');hemi.intensity=1.5;fill.intensity=0;sun.position.set(x-12,50,z+16);ext(34)}
+ else if(mode=='dusk'){sky.material.color.set('#ff9d7a');S.fog.color.set('#e88a6a');sun.color.set('#ff9a5a');sun.intensity=3.6;hemi.color.set('#c9a0d8');hemi.groundColor.set('#8a5a5a');hemi.intensity=1.2;fill.intensity=0;sun.position.set(x-40,18,z+26);ext(34)}
+ else if(mode=='storm'){sky.material.color.set('#6f8bb5');S.fog.color.set('#7f9abf');sun.color.set('#cfe0ff');sun.intensity=1.5;hemi.color.set('#b9d0f5');hemi.groundColor.set('#8a9ac0');hemi.intensity=1.35;fill.intensity=0;sun.position.set(x-26,40,z+34);ext(34)}
  else if(mode=='noon'){S.fog.color.set('#d5ecf7');sky.material.color.set('#eaf6ff');sun.color.set('#fff4dd');sun.intensity=3.6;hemi.color.set('#d5ecff');hemi.groundColor.set('#cdb48c');hemi.intensity=1.7;fill.intensity=0;sun.position.set(x-26,50,z+30);ext(34)}
  else if(mode=='space'){sky.material.color.set('#0a0c1e');S.fog.color.set('#14162c');sun.color.set('#fff6e8');sun.intensity=3.4;hemi.color.set('#8ea2e8');hemi.groundColor.set('#6a6880');hemi.intensity=.95;fill.intensity=0;sun.position.set(x-36,34,z+34);ext(34)}
  else if(mode=='moon'){sky.material.color.set('#2f3f7d');S.fog.color.set('#2c3563');sun.color.set('#a9bcff');sun.intensity=2;hemi.color.set('#8fa0ea');hemi.groundColor.set('#4d4a6a');hemi.intensity=1.35;fill.color.set('#ffb05c');fill.intensity=120;fill.position.set(x+5,6,z+9);sun.position.set(x-26,44,z+34);ext(34)}
  else if(mode=='dark'){sun.color.set('#8fa6ff');sun.intensity=1.5;hemi.color.set('#8f9ae0');hemi.groundColor.set('#5b4c70');hemi.intensity=1.25;fill.color.set('#ffb877');fill.intensity=42;fill.position.set(x+5,6,8);sun.position.set(x+8,22,z+20);ext(16)}
  else{sun.color.set('#a9b4ff');sun.intensity=1.3;hemi.color.set('#a7a9e6');hemi.groundColor.set('#8a7088');hemi.intensity=2.1;fill.color.set('#ffc98c');fill.intensity=230;fill.position.set(x+4,7,9);sun.position.set(x+10,24,z+20);ext(16)}
- sun.target.position.set(x,0,z);rimL.position.set(x+16,16,z-26);rimL.target.position.set(x,3,z);rimL.intensity={in:.9,night:1.1,dark:1.6,moon:2.2,space:2.4}[mode]||1.5;rimL.color.set({day:'#ffe9c4',noon:'#fff6e0',snow:'#eaf4ff',in:'#fff0da'}[mode]||'#9fb8ff')}
+ sun.target.position.set(x,0,z);rimL.position.set(x+16,16,z-26);rimL.target.position.set(x,3,z);rimL.intensity={in:.9,night:1.1,dark:1.6,moon:2.2,space:2.4,sea:2,storm:1.6}[mode]||1.5;rimL.color.set({day:'#ffe9c4',noon:'#fff6e0',snow:'#eaf4ff',in:'#fff0da',dusk:'#ffc08a'}[mode]||'#9fb8ff')}
 function ext(e){const c=sun.shadow.camera;c.left=c.bottom=-e;c.right=c.top=e;c.near=1;c.far=150;c.updateProjectionMatrix()}
 
 // ===== extra cast, rooms and props shared by every episode
@@ -153,14 +156,14 @@ be('cat','critter',{fur:'#e8913c',belly:'#fff1dc',cheek:1,collar:'#3f7ad0',s:.85
 be('robo','robot',{});be('rusty','robot',{c:'#c98a5a',c2:'#6f8f8a',eye:'#ffd34d',s:.8});be('slime','blob',{});be('pinkslime','blob',{c:'#ff7fb4',s:.6});be('ghost','blob',{c:'#eef2ff',ghost:1,face:{blush:'rgba(120,140,240,.4)'}});be('alien','alien',{});be('bluealien','alien',{c:'#6fb4f2',suit:'#e0743a',s:.8});be('dragon','dragon',{});be('reddragon','dragon',{c:'#d8453c',belly:'#ffd9a0',wing:'#6a2f8f',s:1.5});
 add('yeti',()=>makeMon({fur:'#e9f1fa',belly:'#b9d7f0',horn:'#7f93b0',pack:0}));add('swamp',()=>makeMon({fur:'#5c8a3a',belly:'#c9d98a',horn:'#8a5a30',pack:0}));
 const CAST={};for(const n in LAZY)Object.defineProperty(CAST,n,{enumerable:true,configurable:true,get(){const p=LAZY[n]();if(!all.includes(p))all.push(p);Object.defineProperty(CAST,n,{value:p,enumerable:true});return p}});
-const PL=PLACES({T,TX,M,mat,tex:TX_,box,cyl,sph,grp,sign,tree,lamp,car,win,rnd,S});for(const k in PX)ROOMS[k]=PL[k];const OPEN=new Set(['out','village',...Object.keys(PX)]);
+const PL=PLACES({T,TX,M,mat,tex:TX_,box,cyl,sph,grp,sign,tree,lamp,car,win,rnd,S});Object.assign(PL,PLACES2({T,TX,M,mat,tex:TX_,box,cyl,sph,grp,sign,tree,lamp,car,win,rnd,S}));const FX=FXM({T,S,PR,box,sph,cyl,grp,rnd});for(const k in PX)ROOMS[k]=PL[k];const OPEN=new Set(['out','village',...Object.keys(PX)]);
 let EP;const post=makePost(T,R,S,cam,W,H);
 // camera feel: C() sets the shot; shake(k) adds an impact jolt; cut(u,ms) is a whip-pan blur at the start of a shot
 let jolt=0,whip=0;const shake=(u,at,k=1)=>{if(u>=at)jolt=Math.max(jolt,k*Math.exp(-(u-at)*7))};const cut=(u,d=.16)=>{whip=Math.max(whip,1-u/d)};
 let this_;const O=document.createElement('canvas');O.width=W;O.height=H;document.body.append(O);const g=O.getContext('2d',{willReadFrequently:false}),sm=document.createElement('canvas');sm.width=135;sm.height=240;const sg=sm.getContext('2d');
 const vg=g.createRadialGradient(W/2,H*.48,H*.32,W/2,H*.5,H*.68);vg.addColorStop(0,'rgba(40,15,5,0)');vg.addColorStop(1,'rgba(40,15,5,.36)');
 window.frame=(t,q=.93)=>{this_=TM.shots.find(s=>t<s.b)||TM.shots.at(-1);const u=t-this_.a;for(const p of all)p.root.visible=false;for(const k in PR)PR[k].visible=false;cake.rotation.z=0;bricks.rotation.z=0;
- const set=EP.sets[this_.id]||'out';flash=0;jolt=whip=0;LIPS.on=!!TM.env;LIPS.k=TM.env?+(TM.env[Math.round(t*30)]||0):0;post.reset();sky.material.color.set('#fff');S.fog.color.set('#ffd9a6');out.visible=set=='out';sky.visible=OPEN.has(set);for(const k in ROOMS)ROOMS[k].visible=k==set;KP.visible=false;S.background=new T.Color('#2a1d18');
+ const set=EP.sets[this_.id]||'out';flash=0;jolt=whip=0;LIPS.on=!!TM.env;LIPS.k=TM.env?+(TM.env[Math.round(t*30)]||0):0;post.reset();FX.reset();PL.frost(false);PL.fireSign();PL.truck();sky.material.color.set('#fff');S.fog.color.set('#ffd9a6');out.visible=set=='out';sky.visible=OPEN.has(set);for(const k in ROOMS)ROOMS[k].visible=k==set;KP.visible=false;S.background=new T.Color('#2a1d18');
  EP.shots[this_.id](u,t,this_);const hh=EP.still?0:1;cam.position.x+=hh*Math.sin(t*1.1)*.05+Math.sin(t*61)*jolt*.3;cam.position.y+=hh*Math.sin(t*1.7+1)*.035+Math.cos(t*53)*jolt*.3;cam.rotation.z+=hh*Math.sin(t*.8)*.003+Math.sin(t*47)*jolt*.02;cam.updateMatrixWorld();sky.position.copy(cam.position);
  let fd=1e9;const v=new T.Vector3();for(const p of all)if(p.root.visible){v.setFromMatrixPosition(p.root.matrixWorld.compose(p.root.position,p.root.quaternion,p.root.scale));v.y+=3;const d=v.distanceTo(cam.position);v.project(cam);if(Math.abs(v.x)<1&&Math.abs(v.y)<1.2&&v.z<1)fd=Math.min(fd,d)}
  R.render(S,cam);post.run(fd<1e8?fd:18,whip);
@@ -169,5 +172,5 @@ window.frame=(t,q=.93)=>{this_=TM.shots.find(s=>t<s.b)||TM.shots.at(-1);const u=
  return O.toDataURL('image/jpeg',q)};
 
 
-const API={cam,PX,PL,VX,hut,board,cape,mon,sky,rim,T,TX,M,mat,box,cyl,sph,grp,sign,person,house,tree,lamp,hall,car,burst,win,rnd,cl,lerp,ss,back,S,out,ROOMS,KP,PR,put,C,lit,rain,zap,at,TM,cast:Object.defineProperties(CAST,Object.getOwnPropertyDescriptors({hero,mom,pa,teach,biz,pink,guy,dad,wife,mayor,k1,k2,k3,g1,g2,old,tina,gus,gramps,mon})),names:Object.keys(LAZY),makeMon,BE,post,shake,cut,all,b1,b2,b3,trail,many,cake,scale,read,leaves,desk};
+const API={cam,PX,PL,VX,hut,board,cape,mon,sky,rim,T,TX,M,mat,box,cyl,sph,grp,sign,person,house,tree,lamp,hall,car,burst,win,rnd,cl,lerp,ss,back,S,out,ROOMS,KP,PR,put,C,lit,rain,zap,at,TM,cast:Object.defineProperties(CAST,Object.getOwnPropertyDescriptors({hero,mom,pa,teach,biz,pink,guy,dad,wife,mayor,k1,k2,k3,g1,g2,old,tina,gus,gramps,mon})),names:Object.keys(LAZY),makeMon,BE,post,shake,cut,FX,all,b1,b2,b3,trail,many,cake,scale,read,leaves,desk};
 EP=(await import(Q+'/shots.js')).default(API);window.ready=1;

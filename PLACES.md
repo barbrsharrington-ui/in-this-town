@@ -12,6 +12,10 @@ Set name goes in `sets` in shots.js, for example `sets:{hook:'city'}`. `const X=
 | camp | tents, campfire at (0,-1.5), log seats, lake, forest; call PL.flicker(u) | moon, day |
 | castle | courtyard, throne at z=-19 on a red carpet, towers, gate, banners | day, moon |
 | park | ferris wheel, coaster, popcorn, prizes, tickets and ice cream stalls, balloons; call PL.spin(u) | noon, day, moon |
+| firehouse | fire station with sign, yard, road behind the camera; PL.truck(x,z,ry,u) moves the truck, PL.frost(true,u) covers all in snow and ice, PL.fireSign('TEXT') changes the sign | noon, storm, dusk, moon |
+| ship | deck of a pirate ship, mast, striped sail, wheel, cannons; call PL.sail(u) | noon, dusk, moon |
+| reef | sea floor with coral, kelp, fish, stone arch; call PL.swim(u) | sea |
+| desert | western street: saloon, bank, jail, store, cacti; call PL.tumble(u) | day, noon, dusk, moon |
 | kitchen, night, bedroom, classroom, hall | indoor rooms at x=1000, 1100, 1200, 1300, 1400 | in, night, dark |
 
 New place: add a block to places.js the same way (own x, at least 1000 from the others), add its x to PX, draw it, look at it, then add a row here.

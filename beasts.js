@@ -12,8 +12,8 @@ function shell(p,build,o={}){const root=grp(p),body=grp(root),st={blush:0,...o.f
  talk(t,b='flat'){const k=LIPS.on?LIPS.k:(Math.sin(t*21)+Math.sin(t*13.3)>0?2:0);set(k?'o'+k:'smile',b,0);R.jaw&&R.jaw(k/3);head.rotation.x=Math.sin(t*7)*.06;head.rotation.z=Math.sin(t*4.3)*.08;return P}};
  set('smile','flat',0);root.scale.setScalar(o.s||1);return P}
 const facePlane=(h,w,y,z)=>{const f=new T.Mesh(new T.PlaneGeometry(w,w),drawFace('smile'));f.position.set(0,y,z);h.add(f);return f};
-const eyeBalls=(h,x,y,z,r=.17,c='#1c1512')=>[-1,1].map(s=>{const e=grp(h,s*x,y,z);sph(e,r,std(c,.15));sph(e,r*.34,new T.MeshBasicMaterial({color:'#fff'}),r*.35,r*.4,r*.75);return e});
-const eyeMood=(E,k)=>{const y={laugh:.25,sleepy:.3,sus:.45,smug:.5,angry:.7,shock:1.35,wow:1.45}[k]??1;E.forEach(e=>e.scale.set(y>1?y:1,y,1))};
+const eyeBalls=(h,x,y,z,r=.17,c='#1c1512')=>[-1,1].map(s=>{const e=grp(h,s*x,y,z);sph(e,r,std(c,.15));sph(e,r*.34,new T.MeshBasicMaterial({color:'#fff'}),r*.35,r*.4,r*.75);const a=new T.Mesh(new T.TorusGeometry(r*.95,r*.24,8,16,Math.PI),std(c,.3));a.position.set(0,-r*.3,r*.55);a.visible=false;e.add(a);e.arc=a;return e});
+const eyeMood=(E,k)=>{const y={laugh:.25,sleepy:.3,sus:.45,smug:.5,angry:.7,shock:1.35,wow:1.45}[k]??1;E.forEach(e=>{const h=k=='laugh'&&!!e.arc;if(e.arc)e.children.forEach(q=>q.visible=(q==e.arc)==h);e.scale.set(y>1?y:1,h?1:y,1)})};
 // cat dog fox raccoon goat pig bear: ears, tail, snout and colours make the animal
 export const critter=(p,o)=>shell(p,(root,body)=>{o={fur:'#e08a3a',belly:'#fff4e2',ears:'cat',tail:'long',...o};const f=fur(o.fur),b2=fur(o.belly);body.position.y=1.15;
  box(body,1.5,1.35,2.5,f,0,.45,-.2,.5);box(body,1.1,.5,2.1,b2,0,-.05,-.1,.22);const L=[];for(const z of[.65,-1.1])for(const s of[-1,1]){const l=grp(body,s*.48,.1,z);box(l,.46,1.15,.5,f,0,-.6,0,.16);box(l,.5,.3,.62,o.paws?fur(o.paws):b2,0,-1.08,.06,.12);L.push(l)}

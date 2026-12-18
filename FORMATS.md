@@ -1,50 +1,66 @@
 # Story variety
-The owner wants variety: real stories with characters and stakes, not just "a rule, then things happen to people". He pointed to a superhero ranking story and a hidden-monsters story as the kind he likes. Use them for the KIND of story only; never reuse their plots, names, jokes or lines.
+The owner said on 2026-12-17 that the videos were way too similar. Being different from the last videos now matters as much as being good. It is not enough to change the rule in the same template.
 
-## Every story has
-- A hero who WANTS something or is the odd one out, at least one other named character, and a problem that gets worse.
-- A moment where the hero does something. Things do not just happen to him.
-- A payoff set up earlier (in 003 his useless power beats the monster), then a last-line hook or cliffhanger.
-- One weird detail people will comment about.
+## The variety check (do this before writing)
+Look at the last 5 rows of STORIES.md and at the newest videos on the channel. The new video must differ from EACH of the last 3 in at least six of these eight:
+lead character · narrator voice · format · story type · main place · music · opening words · how it ends
+And always:
+- The lead is not the boy in the yellow hoodie (`hero`) more than once in ten videos. At least every second lead is not a human. Do not reuse a lead within 8 videos, except in a Part 2.
+- "In this town/village/..., everyone/every..." opens at most one video in ten. The same goes for a story about a strange rule.
+- At least two voices speak. The narrator is the male voice `hero`, `calm`, `teen` or `deep` in about half the videos, and someone else in the rest.
+- Do not end on "but last night..." or a countdown again unless the last five did not.
+- The title does not start like the last three titles.
 
-## Types: never the same type twice in a row, and at most one "strange rule" in any four videos
-| Type | What it is |
+## Formats: how the story is told (rotate)
+| Format | How it sounds |
 |---|---|
-| Powers and rankings | scoreboards, tiers, worst power wins, hero school, villain tryouts |
-| Village adventure | village, woods, forbidden door or well, festival, traveller, treasure, monster with a twist |
-| Spooky | something is watching, do not look, count the people, the extra kid. Tense, never gory; nobody is shown being hurt |
-| Mystery | one clue per scene, the answer flips the first line |
-| Rivalry | two kids, two villages or two shops; contest, cheating, unexpected winner |
-| Meme town | a current meme is the law of the town or the hero's problem |
-| Strange rule | the classic "In this town" rule, used sparingly |
-| Part 2 | continue a story that did well or ended on a cliffhanger (003 can continue) |
+| Job interview | "What is your biggest skill?" (used in 004) |
+| Mon-Tue-Wed | one line per day, each day worse |
+| Breaking news | the `radio` voice reports live, the reporter gets pulled into the story |
+| Court case | a tiny judge, a silly crime, a surprise witness |
+| Nature documentary | calm voice watches a very normal creature, who can hear it |
+| Phone call or voice mail | we hear one side, then see the other |
+| Survival guide | "Step one: do not feed it." Step two shows why |
+| Countdown list | "Five signs your cat is the mayor", number one changes everything |
+| Two sides | the same event told by two enemies who disagree, pictures show the truth |
+| Review | a ghost reviews houses, a dragon reviews castles, with stars |
+| Lost and found | an object tells its own story |
+| Legend | third person: "Nobody had ever beaten the goat." |
+| Plan gone wrong | heist or prank, each step fails in a new way |
+| Dialogue only | two characters, no narrator |
+| Last day / first day | school, job, retirement of a villain |
+| Backwards | start with the disaster, go back step by step |
 
-Openers change with the place: "In this city", "On this island", "In this castle", "At this camp", "On this moon base", "In this village", "In this town".
+## Story types
+Powers and rankings · Adventure · Spooky (tense, never gory, nobody is shown being hurt) · Mystery · Rivalry · Meme · Friendship · Underdog · Heist · Comedy of errors · Strange rule (rare) · Part 2 of one that did well
 
-## Places: change them too
-The owner wants different environments, not only the town or the village. Pick the place that makes the story funnier or scarier, and do not use the same main place in two videos in a row. Move between two or three places inside a story when it helps. All places are in PLACES.md.
+## What every story has
+- A lead who WANTS something, a named second character, and a problem that gets worse.
+- Line one shows something nobody has seen before, in under 2.5 seconds, with no set-up.
+- A joke or surprise every 5 seconds. Say it short. The picture does the joke, the words set it up.
+- A payoff planted earlier, and a last line that makes people watch again or comment. Best is an ending that loops into the first line.
+
+## Places
+Pick the place that makes the story funnier or scarier. Never the same main place in two videos in a row. Use two or three places when it helps. All of them: PLACES.md.
+
+## Picture quality
+- 14-18 shots in 35-60 seconds, and 100-150 words. Something moves in every shot: a character acts, and the camera pushes, pans or follows.
+- Mix shot sizes: wide, two people, close-up face, over the shoulder, low angle for big things. Never two of the same in a row.
+- Act it out: anticipation, then the action, then a bounce. Use shake() on hits, FX, and real faces (smug, sus, wow, laugh, cry).
+- A new prop or costume made for this story in every video. Use light that fits: noon, dusk, storm, moon, sea, space.
 
 ## Memes
-- Search the web for what is trending THIS week with kids and teens; old memes look cringe. One or two per video, as a joke that still works if you do not know the meme.
-- Turn the idea into our own joke. No real people, celebrities, brands, songs, or characters from games, films or brainrot series, not even renamed look-alikes. Nothing sexual, hateful, or dangerous to copy.
+Search the web for what is trending THIS week with kids and teens. One or two per video at most, as a joke that still works if you do not know the meme. No real people, celebrities, brands, songs, or characters from games, films or brainrot series, not even renamed look-alikes. Nothing sexual, hateful or dangerous to copy.
 
-## Length
-35-65 seconds, 100-165 words, up to 18 shots, a new picture every 2-3 seconds. Longer is fine only if every line earns it.
-
-## Idea bank (ChatGPT has this same list for its videos: do not use these for the 6 AM video, invent new ones)
-- Everybody in hero school gets a sidekick. Mine is a goose, and the goose ranks higher than me. (Powers)
-- The village well answers one question a year. This year it asked one. (Village adventure)
-- There are 24 kids in our class photo. There are 23 kids in our class. (Spooky)
-- Villain tryouts: the nicest kid in town keeps getting the job by accident. (Powers)
-- Two villages have fought over a bridge for 100 years. Nobody has checked what is under it. (Rivalry)
-- Aura is real money here, and my mom just grounded my aura. (Meme town)
-- The lighthouse only turns on when someone is lying about going home. (Mystery)
-- The monster under my bed is hiding from something. (Spooky)
-- The scoreboard reaches zero. (Part 2 of 003)
-- Every building in this city has a floor 13 button. Mine lights up by itself. (Spooky, city)
-- The king picks a new king every Tuesday, and today he picked me. (Village adventure, castle)
-- The island's treasure map is drawn fresh every morning, by someone nobody has met. (Mystery, island)
-- The roller coaster counts its riders. It always comes back with one more. (Spooky, park)
-- Moon base pizza delivery takes nine years. Mine just arrived, and I never ordered one. (Mystery, moonbase)
-- The snowman at the end of our street is one step closer every morning, and he's bringing homework. (Spooky and funny, snow)
-- Camp has one rule: never roast the last marshmallow. (Strange rule, camp)
+## Idea bank
+(for the 6 AM video only, ChatGPT does not have this list; cross out when used, then add two new ones)
+- A goat has never lost a staring contest. Today it faces a painting. (Legend, desert)
+- A pirate captain is scared of water, and his crew just found out. (Two sides, ship)
+- A ghost leaves one-star reviews of every house it haunts. One house asks for a refund. (Review)
+- The raccoon gang steals only left shoes. The detective is missing a left shoe. (Heist, city)
+- A robot's first day as a kindergarten teacher, voted best teacher by robots. (First day, classroom)
+- A crab-sized slime enters a strongman contest, and cannot be put down. (Underdog, park)
+- Live news: a penguin has been standing in the bank line for six days. (Breaking news)
+- A knight guards a door for 40 years. He never asked what is behind it. Nan did. (Mystery, castle)
+- The owl who cannot stay awake at night gets the night watch job. (Comedy of errors, camp)
+- The alien came to invade, but the bus was late. (Plan gone wrong, city)
