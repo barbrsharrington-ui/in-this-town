@@ -25,5 +25,15 @@ Keep the blocky 3D toy look, the big one-word captions and original music. Since
 - Episodes marked NOT UPLOADED are only posted if the line does not say they are left to the owner and ChatGPT. If such an mp4 is no longer on the `upload` branch, render the episode again from its folder.
 - Was a NOT UPLOADED episode posted by hand? get_data (youtube, fields video, video_title, privacy_status) also lists private videos (checked 2026-12-17 with 002), but the data can be a few hours old. Not listed and its slot passed more than 6 hours ago = not posted, so use it in the next empty slot. Not listed and its slot is more recent = unclear, leave it and tell the owner.
 
-## Handing a video to ChatGPT (the 3 PM slot, since 2026-12-18)
-The owner's ChatGPT uploads the 3 PM video. Make episodes/NNN/post.json (copy the shape of 005: number, title, description, tags, publish_at, when), then `bash handoff.sh NNN`. It must end with `handoff ok`. The links never change: https://raw.githubusercontent.com/barbrsharrington-ui/in-this-town/handoff/next.txt and next.mp4. Write HANDED TO CHATGPT in STORIES.md, never upload that episode with Windsor.ai, and fill in its video id when it shows up on the channel. Only one video waits there at a time: a new one replaces the old one.
+## Three videos a day (since 2026-12-18)
+| Slot (Arizona) | Made by the run at | Uploaded by |
+|---|---|---|
+| 6 AM | 1:43 AM the same day | Claude with Windsor.ai (1 upload a day) |
+| 3 PM | 4:17 AM the same day | the owner's ChatGPT, slot name `3pm` |
+| 6 PM | 8:37 PM the evening before | the owner's ChatGPT, slot name `6pm` |
+
+### Claim first, so two runs never make the same thing
+As soon as the idea is chosen: pull "kit", take the next free episode number, add its row to STORIES.md with "IN PROGRESS", the slot and the idea, commit and push. If the push is refused, pull and look again. Commit and push script.json and shots.js when they work, before rendering, so that an interrupted run can be finished. If STORIES.md already has an IN PROGRESS row for your own slot that is more than 3 hours old, finish that episode instead of starting a new one.
+
+## Handing a video to ChatGPT
+Make episodes/NNN/post.json (copy the shape of 005: number, title, description, tags, publish_at, when), then `bash handoff.sh NNN 3pm` (or 6pm, or noon). It must end with `handoff ok`. ChatGPT reads the list at https://raw.githubusercontent.com/barbrsharrington-ui/in-this-town/handoff/today.txt. Write HANDED TO CHATGPT in STORIES.md, never upload that episode with Windsor.ai, and fill in its video id when it shows up on the channel. A new video replaces the old one of the same slot only.
