@@ -18,19 +18,22 @@ Keep the blocky 3D toy look, the big one-word captions and original music. Since
 
 ## Posting
 - `bash host.sh NNN` puts the mp4 on the `upload` branch (it keeps only the latest upload, so host all the videos of a run in one call). Never commit mp4 files to `kit`. Commit the episode folder and STORIES.md to the `kit` branch and push.
-- Windsor.ai connector youtube, account 214756 (channel huxville), action upload_video: video_url https://raw.githubusercontent.com/barbrsharrington-ui/in-this-town/upload/NNN.mp4, category_id 24, made_for_kids false (owner's answer), privacy_status private, publish_at the slot (6 AM America/Phoenix, always -07:00; one video a day, ChatGPT posts the 9 AM, 12 PM, 3 PM and 6 PM ones). One upload per slot.
+- Windsor.ai connector youtube, account 214756 (channel huxville), action upload_video: video_url https://raw.githubusercontent.com/barbrsharrington-ui/in-this-town/upload/NNN.mp4, category_id 24, made_for_kids false (owner's answer), privacy_status private, publish_at the slot (9 AM America/Phoenix, always -07:00). One upload per slot.
 - Title: the hook itself as a short sentence + " #shorts", for example "A Dragon Applied to Be a Firefighter #shorts" (under 70 characters). Do not start every title with "In This Town". Description: one teaser line, "New story every day. Comment who should star in the next one!", "Original animated story and music. The narrator is an AI voice.", then #inthistown #storytime #animation #shorts.
 - Record the slot and video id in STORIES.md and push.
 - Upload limit: the connected Windsor.ai plan may allow only 1 YouTube upload a day. It resets at midnight Pacific Time (1 AM in Arizona in winter, midnight in summer). On that error do not retry and do not look for a way around it. Send the owner the mp4 with its title, description and slot, so they can upload it to huxville by hand as Private, and mark it NOT UPLOADED in STORIES.md. Once they have uploaded it, update_video_details (video_id, title, description, tags, publish_at) schedules it.
 - Episodes marked NOT UPLOADED are only posted if the line does not say they are left to the owner and ChatGPT. If such an mp4 is no longer on the `upload` branch, render the episode again from its folder.
 - Was a NOT UPLOADED episode posted by hand? get_data (youtube, fields video, video_title, privacy_status) also lists private videos (checked 2026-12-17 with 002), but the data can be a few hours old. Not listed and its slot passed more than 6 hours ago = not posted, so use it in the next empty slot. Not listed and its slot is more recent = unclear, leave it and tell the owner.
 
-## Three videos a day (since 2026-12-18)
+## Four videos a day (since 2026-12-18)
 | Slot (Arizona) | Made by the run at | Uploaded by |
 |---|---|---|
-| 6 AM | 1:43 AM the same day | Claude with Windsor.ai (1 upload a day) |
+| 9 AM | 1:43 AM the same day | Claude with Windsor.ai (1 upload a day) |
+| 12 PM | 11:13 PM the evening before | the owner's ChatGPT, slot name `noon` |
 | 3 PM | 4:17 AM the same day | the owner's ChatGPT, slot name `3pm` |
 | 6 PM | 8:37 PM the evening before | the owner's ChatGPT, slot name `6pm` |
+
+ChatGPT reads the list once a day at 9 AM, so everything must be handed over before then. If the plan's usage runs low, quality comes before number: skip a slot and say so rather than hand over something weaker.
 
 ### Claim first, so two runs never make the same thing
 As soon as the idea is chosen: pull "kit", take the next free episode number, add its row to STORIES.md with "IN PROGRESS", the slot and the idea, commit and push. If the push is refused, pull and look again. Commit and push script.json and shots.js when they work, before rendering, so that an interrupted run can be finished. If STORIES.md already has an IN PROGRESS row for your own slot that is more than 3 hours old, finish that episode instead of starting a new one.

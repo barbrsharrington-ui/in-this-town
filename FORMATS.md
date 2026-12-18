@@ -62,7 +62,7 @@ Pick the place that makes the story funnier or scarier. Never the same main plac
 Search the web for what is trending THIS week with kids and teens. One or two per video at most, as a joke that still works if you do not know the meme. No real people, celebrities, brands, songs, or characters from games, films or brainrot series, not even renamed look-alikes. Nothing sexual, hateful or dangerous to copy.
 
 ## Idea bank
-(for the 6 AM video only, ChatGPT does not have this list; cross out when used, then add two new ones)
+( cross out when used, then add two new ones)
 - A goat has never lost a staring contest. Today it faces a painting. (Legend, desert)
 - A pirate captain is scared of water, and his crew just found out. (Two sides, ship)
 - A ghost leaves one-star reviews of every house it haunts. One house asks for a refund. (Review)
