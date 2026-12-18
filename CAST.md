@@ -29,3 +29,6 @@ honk boing sparkle fail knock gong laser magic, and with a length like rain: dru
 ## Effects (FX, call every frame they should show) and camera
 FX.flame(t,x,y,z,yaw,len,pitch,width) · FX.blaze(t,x,y,z,size) · FX.smoke · FX.sparkle · FX.confetti · FX.hearts · FX.ice(x,y,z,w,h,d)
 shake(u,when,strength) for hits · cut(u) whip-pan at the start of a shot · post.grade(contrast,saturation,lift) · post.blur(0..1.5) background blur · "pop":[words] in script.json makes those caption words yellow
+- FX.sneeze(k,x,y,z,yaw,len,w) cloud, k = seconds since it started · FX.ring(k,x,y,z,r) shock ring
+- script.json: "big":1.5 on a line = big caption, "sp":0.7 = slower line, "mute":[[from,to]] = music drops out, "music2":[[mood,from,to]] = other music for a part. shots.js may return over:{id(g,u,W,H)} to draw text on top (end card in 005)
+- More sounds: inhale sneeze megasneeze stamp quack scratch. More voices: pickle, baron

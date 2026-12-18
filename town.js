@@ -72,7 +72,7 @@ const metal=c=>new T.MeshStandardMaterial({color:c,roughness:.28,metalness:.75,e
 // hats and gear. o.hat: top party cap beanie crown wizard chef pirate helmet(knight) space ninja hood viking headset; o.gear: [backpack apron armor beard scarf belt robe quiver]
 function gear(o,h,b,root){const c=o.hc||'#d8433b';switch(o.hat){
  case'cap':{const d=sph(h,.9,c,0,.46,-.06);d.scale.set(1,.78,1);box(h,1.25,.1,.8,c,0,.5,.95,.05);sph(h,.1,c,0,1.17,-.04);break}
- case'beanie':{const d=sph(h,.9,c,0,.5,-.05);d.scale.y=.85;cyl(h,.93,.93,.3,o.hc2||'#fff',0,.52,-.04,24);sph(h,.26,o.hc2||'#fff',0,1.33,-.05);break}
+ case'beanie':{const d=sph(h,.86,c,0,.66,-.1);d.scale.y=.8;cyl(h,.89,.89,.26,o.hc2||'#fff',0,.68,-.1,24);sph(h,.25,o.hc2||'#fff',0,1.42,-.1);break}
  case'crown':{const g=metal('#ffc93c');cyl(h,.74,.68,.42,g,0,.85,0,24);for(let i=0;i<7;i++){const a=i*.8976;cyl(h,0,.17,.42,g,Math.cos(a)*.66,1.22,Math.sin(a)*.66,5);sph(h,.09,['#e84a5f','#54c6eb'][i%2],Math.cos(a)*.72,.86,Math.sin(a)*.72)}break}
  case'wizard':{cyl(h,1.25,1.3,.1,c,0,.66,0,30);const k=cyl(h,.12,.78,1.7,c,0,1.5,-.05,20);k.rotation.x=-.1;const t=cyl(h,0,.13,.55,c,.12,2.5,-.2,10);t.rotation.z=-.8;cyl(h,.78,.8,.2,'#ffd34d',0,.82,0,24);break}
  case'chef':{cyl(h,.72,.7,.6,'#fff',0,.95,0,24);for(let i=0;i<7;i++)sph(h,.42,'#fff',Math.cos(i*.9)*.42,1.45,Math.sin(i*.9)*.42);sph(h,.5,'#fff',0,1.6,0);break}

@@ -3,8 +3,8 @@ import sys,json,re,os,subprocess as sp,difflib,numpy as np
 H=os.path.dirname(os.path.abspath(__file__));os.chdir(H);ep,cmd=sys.argv[1:3];E=f'episodes/{ep}';W=f'work/{ep}';os.makedirs(W,exist_ok=True);J=json.load(open(E+'/script.json'))
 # voices: sid = stock voice, up = pitch, fx = robot|radio|ghost|cave, col = caption colour. Any of them can narrate: "narrator":"zoe" in script.json
 VO={'hero':dict(sid=5,speed=1.0,up=1.3),'mom':dict(sid=0,speed=1.08),'dad':dict(sid=7,speed=1.0),'girl':dict(sid=1,speed=1.1),'old':dict(sid=9,speed=.95),'mayor':dict(sid=6,speed=1.0),'monster':dict(sid=9,speed=1.15,up=.86),
-'zoe':dict(sid=3,speed=1.05,up=1.12),'teen':dict(sid=8,speed=1.02,up=1.16),'calm':dict(sid=7,speed=.98,up=1.05),'lady':dict(sid=2,speed=1.0),'deep':dict(sid=6,speed=.98),'kid':dict(sid=3,speed=.95,up=1.32),'tiny':dict(sid=3,speed=.8,up=1.6),'goose':dict(sid=8,speed=.82,up=1.62),'granny':dict(sid=4,speed=.88,up=.96),'giant':dict(sid=9,speed=1.25,up=.74),'robot':dict(sid=8,speed=.96,up=1.1,fx='robot'),'radio':dict(sid=6,speed=1.06,fx='radio'),'ghost':dict(sid=2,speed=.9,up=1.08,fx='ghost'),'queen':dict(sid=0,speed=.98,up=.97),'pirate':dict(sid=9,speed=1.05,up=1.04),'alien':dict(sid=3,speed=.85,up=1.45,fx='robot')}
-COL={'mom':'#ffb3c7','dad':'#a9e08a','girl':'#ffc2e2','old':'#ffe2a0','mayor':'#ffd34d','monster':'#c9a8ff','zoe':'#ff9fd0','teen':'#9fe8ff','calm':'#bfe3ff','lady':'#ffc9a0','deep':'#ffb05c','kid':'#b6f28a','tiny':'#b6f28a','goose':'#ffd34d','granny':'#e7c4ff','giant':'#ff9a7a','robot':'#7df3ff','radio':'#ffe14d','ghost':'#d5dcff','queen':'#e9a8ff','pirate':'#ffa27a','alien':'#a6ff8f','hero':'#fff3b0'}
+'zoe':dict(sid=3,speed=1.05,up=1.12),'teen':dict(sid=8,speed=1.02,up=1.16),'calm':dict(sid=7,speed=.98,up=1.05),'lady':dict(sid=2,speed=1.0),'deep':dict(sid=6,speed=.98),'kid':dict(sid=3,speed=.95,up=1.32),'tiny':dict(sid=3,speed=.8,up=1.6),'goose':dict(sid=8,speed=.82,up=1.62),'granny':dict(sid=4,speed=.88,up=.96),'giant':dict(sid=9,speed=1.25,up=.74),'robot':dict(sid=8,speed=.96,up=1.1,fx='robot'),'radio':dict(sid=6,speed=1.06,fx='radio'),'ghost':dict(sid=2,speed=.9,up=1.08,fx='ghost'),'queen':dict(sid=0,speed=.98,up=.97),'pirate':dict(sid=9,speed=1.05,up=1.04),'pickle':dict(sid=1,speed=.84,up=1.4),'baron':dict(sid=9,speed=1.0,up=.82),'alien':dict(sid=3,speed=.85,up=1.45,fx='robot')}
+COL={'pickle':'#ffe14d','baron':'#d9a0ff','mom':'#ffb3c7','dad':'#a9e08a','girl':'#ffc2e2','old':'#ffe2a0','mayor':'#ffd34d','monster':'#c9a8ff','zoe':'#ff9fd0','teen':'#9fe8ff','calm':'#bfe3ff','lady':'#ffc9a0','deep':'#ffb05c','kid':'#b6f28a','tiny':'#b6f28a','goose':'#ffd34d','granny':'#e7c4ff','giant':'#ff9a7a','robot':'#7df3ff','radio':'#ffe14d','ghost':'#d5dcff','queen':'#e9a8ff','pirate':'#ffa27a','alien':'#a6ff8f','hero':'#fff3b0'}
 def effect(w,k,SR):
     from scipy.signal import butter,sosfilt
     t=np.arange(len(w))/SR
@@ -35,7 +35,7 @@ def voice():
     for s in J['shots']:
         a=t
         for l in s['lines']:
-            nr=J.get('narrator','hero');wh=l.get('who',nr);o=VO[wh];w,st=take(l['t'],o);w=effect(w,o.get('fx'),SR);w=w*.09/np.sqrt((w[np.abs(w)>.01]**2).mean());c=[COL[wh]] if wh!=nr else [];wd+=[[re.sub(r'[",.!?]','',x),round(t+st[i],3),round(t+st[i+1],3)]+c for i,x in enumerate(l['t'].split())];g=int(l.get('gap',.1)*SR);buf+=[w,np.zeros(g,np.float32)];t+=(len(w)+g)/SR
+            nr=J.get('narrator','hero');wh=l.get('who',nr);o=dict(VO[wh]);o['speed']*=l.get('sp',1);w,st=take(l['t'],o);w=effect(w,o.get('fx'),SR);w=w*.09/np.sqrt((w[np.abs(w)>.01]**2).mean());c=[COL[wh]] if wh!=nr else [];c=[l.get('col',COL[wh]),l['big']] if l.get('big') else c;wd+=[[re.sub(r'[",.!?]','',x),round(t+st[i],3),round(t+st[i+1],3)]+c for i,x in enumerate(l['t'].split())];g=int(l.get('gap',.1)*SR);buf+=[w,np.zeros(g,np.float32)];t+=(len(w)+g)/SR
         sh.append({'id':s['id'],'a':round(a,3) if sh else 0})
     for i,s in enumerate(sh):s['b']=sh[i+1]['a'] if i+1<len(sh) else round(t+J.get('tail',1.3),3)
     v=np.concatenate(buf);sf.write(W+'/vo.wav',v,SR);n=int(sh[-1]['b']*30)+2;e=np.array([np.sqrt((v[int(i*SR/30):int((i+1)*SR/30)]**2).mean()) if int((i+1)*SR/30)<len(v) else 0 for i in range(n)]);q=np.percentile(e[e>.005],[25,55,85]);env=''.join(str(int((x>.008)*1*sum([x>q[0]*.5,x>q[1],x>q[2]]))) for x in e);json.dump({'shots':sh,'words':wd,'dur':sh[-1]['b'],'env':env,'pop':[x.lower() for x in J.get('pop',[])]},open(E+'/timing.json','w'));print('total',sh[-1]['b'],'s');[print(' ',s['id'],s['a'],'len',round(s['b']-s['a'],2)) for s in sh]
@@ -88,17 +88,31 @@ def mix():
         x=np.zeros(int(.7*SR))
         for k in range(3):j=int(k*.2*SR);t=tt(.12);y=(1.1*np.sin(2*np.pi*150*t)+f(N(t),1500))*np.exp(-t*40);x[j:j+len(y)]+=y
         return x
+    def inhale(d=.5):t=tt(d);x=N(t);return .8*(f(x,3200)-f(x,900))*(t/d)**1.6
+    def sneeze():t=tt(.7);x=N(t);return 1.5*(f(x,4200)-f(x,500)*.6)*np.exp(-t*9)*np.minimum(1,t*90)+.7*np.sin(2*np.pi*(210*t-120*t*t))*np.exp(-t*11)
+    def megasneeze():
+        t=tt(2.6);x=N(t);return 2*(f(x,3000)-f(x,200)*.3)*np.exp(-t*1.9)*np.minimum(1,t*60)+1.6*np.sin(2*np.pi*(58*t-7*t*t))*np.exp(-t*1.6)
+    def stamp():t=tt(.25);return 1.2*np.sin(2*np.pi*95*t)*np.exp(-t*26)+.8*f(N(t),2200)*np.exp(-t*50)
+    def quack():
+        x=np.zeros(int(.5*SR))
+        for j in(0,.2):t=tt(.15);h=2*np.pi*np.cumsum(330+130*np.sin(np.pi*t/.15))/SR;y=.4*f(np.tanh(4*np.sin(h)),2400)*np.sin(np.pi*t/.15);k=int(j*SR);x[k:k+len(y)]+=y
+        return x
+    def scratch():t=tt(.5);return .7*(f(N(t),3500)-f(N(t),600))*np.abs(np.sin(2*np.pi*(5*t+9*t*t)))*np.exp(-t*3)
     def laser():t=tt(.35);return .35*np.sin(2*np.pi*(1900*t-2300*t*t))*np.exp(-t*7)
     def magic():return np.pad(sparkle(),(0,int(.1*SR)))+np.pad(riser(.8),(0,int(.6*SR)))*.5
-    F=dict(honk=honk,boing=boing,sparkle=sparkle,fail=wahwah,drumroll=drumroll,cheer=cheer,gong=gong,knock=knock,laser=laser,magic=magic,thud=thud,crack=crack,whoosh=whoosh,pop=pop,beep=beep,ding=ding,rain=rain,thunder=thunder,splash=splash,bubble=bubble,creak=creak,tick=tick,step=step,boom=boom,riser=riser);fx=np.zeros(n+4*SR)
+    F=dict(inhale=inhale,sneeze=sneeze,megasneeze=megasneeze,stamp=stamp,quack=quack,scratch=scratch,honk=honk,boing=boing,sparkle=sparkle,fail=wahwah,drumroll=drumroll,cheer=cheer,gong=gong,knock=knock,laser=laser,magic=magic,thud=thud,crack=crack,whoosh=whoosh,pop=pop,beep=beep,ding=ding,rain=rain,thunder=thunder,splash=splash,bubble=bubble,creak=creak,tick=tick,step=step,boom=boom,riser=riser);fx=np.zeros(n+4*SR)
     def add(x,t,a):
         i=int(max(0,t)*SR)
         if i<n:x=x[:len(fx)-i];fx[i:i+len(x)]+=a*x
     for s in T['shots'][1:]:add(whoosh(.28),s['a']-.14,.22)
     for c in J['sfx']:
-        if c[0] in('rain','whoosh','beep','riser','drumroll','cheer') and len(c)>3:add(F[c[0]](c[2]),when(c[1]),c[3])
+        if c[0] in('rain','whoosh','beep','riser','drumroll','cheer','inhale') and len(c)>3:add(F[c[0]](c[2]),when(c[1]),c[3])
         else:add(F[c[0]](),when(c[1]),c[2] if len(c)>2 else 1)
-    add(boom(),T['dur']-1.35,.7);tw=when('@'+J['twist'])-.05;mus=make(T['dur'],tw,T['dur']-1.3,mood=J.get('music','lofi'),seed=int(ep));mus=np.pad(mus[:n],(0,max(0,n-len(mus))));env=np.convolve(np.abs(v)[::480],np.ones(25)/25,'same');env=np.interp(np.arange(n),np.arange(len(env))*480,env)
+    add(boom(),T['dur']-1.35,.7);tw=when('@'+J['twist'])-.05;mus=make(T['dur'],tw,T['dur']-1.3,mood=J.get('music','lofi'),seed=int(ep));mus=np.pad(mus[:n],(0,max(0,n-len(mus))));tm=np.arange(n)/SR;ramp=lambda a,b,f=.12:np.clip((tm-a)/f,0,1)*np.clip((b-tm)/f+1,0,1)
+    for m2,a,b in J.get('music2',[]):
+        a,b=when(a),when(b);x2=make(T['dur'],b+9,b,mood=m2,seed=int(ep)+1);x2=np.pad(x2[:n],(0,max(0,n-len(x2))));g=ramp(a,b,.3);mus=mus/np.abs(mus).max()*(1-g)+x2/np.abs(x2).max()*g
+    for a,b in J.get('mute',[]):mus=mus*(1-ramp(when(a),when(b),.08))
+    env=np.convolve(np.abs(v)[::480],np.ones(25)/25,'same');env=np.interp(np.arange(n),np.arange(len(env))*480,env)
     vr=np.sqrt((v[np.abs(v)>.01]**2).mean())*.85;k=int(tw*SR);mus*=vr*10**(-10.5/20)/np.sqrt((mus[k:k+8*SR]**2).mean());x=v*.85+mus*(1-.3*np.clip(env/.08,0,1))+np.tanh(fx[:n])*.3;m=SR//4;x[-m:]*=np.linspace(1,0,m);x=np.tanh(x*1.1)/1.05;sf.write(W+'/mix.wav',np.stack([x,x],1),SR)
 def node(*a):sp.run(['node','run.mjs',ep,*map(str,a)],check=True)
 T=lambda:json.load(open(E+'/timing.json'))

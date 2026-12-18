@@ -6,8 +6,12 @@ const F=pool('fxflame',80,(g,i)=>spr(g,['#ff4a12','#ff7a1f','#ffb02e','#ffe98a']
 const CF=pool('fxconf',90,(g,i)=>box(g,.28,.05,.18,gl(cs[i%5])));const SM=pool('fxsmoke',34,(g,i)=>spr(g,i%2?'#8b8690':'#6b6670',.5,tS));
 const star=new T.Shape();for(let i=0;i<8;i++){const r=i%2?.16:1,a=i*.7854;star[i?'lineTo':'moveTo'](Math.cos(a)*r,Math.sin(a)*r)}const SP=pool('fxspark',26,(g,i)=>{const m=new T.Mesh(new T.ShapeGeometry(star),gl(i%3?'#fff6c0':'#ffd34d'));g.add(m);return m});
 const hs=new T.Shape();hs.moveTo(0,-.9);hs.bezierCurveTo(-1.5,.2,-.8,1.2,0,.4);hs.bezierCurveTo(.8,1.2,1.5,.2,0,-.9);const HE=pool('fxheart',12,g=>{const m=new T.Mesh(new T.ShapeGeometry(hs),gl('#ff5d7f'));g.add(m);return m});
-const IC=[0,1,2,3,4].map(i=>{const g=PR['fxice'+i]=grp(S);const m=new T.MeshStandardMaterial({color:'#8fd0ff',transparent:true,opacity:.36,roughness:.04,envMapIntensity:3.5,depthWrite:false});const b=box(g,1,1,1,m,0,.5,0,.08);b.castShadow=true;b.layers.set(1);return g});let ic=0;
-return{reset(){ic=0},
+const IC=[0,1,2,3,4].map(i=>{const g=PR['fxice'+i]=grp(S);const m=new T.MeshStandardMaterial({color:'#8fd0ff',transparent:true,opacity:.36,roughness:.04,envMapIntensity:3.5,depthWrite:false});const b=box(g,1,1,1,m,0,.5,0,.08);b.castShadow=true;b.layers.set(1);return g});let ic=0;const SZ=[0,1].map(q=>pool('fxsneeze'+q,70,(g,i)=>spr(g,['#ffffff','#e6fbff','#c9f2e0'][i%3],.8,i%4?tS:tF)));let sz=0;const RG=[0,1,2].map(i=>{const m=new T.Mesh(new T.TorusGeometry(1,.1,8,60),gl('#ffffff',.7));m.layers.set(1);PR['fxring'+i]=m;S.add(m);return m});
+return{reset(){ic=0;sz=0},
+ // sneeze cloud: k = seconds since the sneeze, from (x,y,z) towards yaw, len long, w wide
+ sneeze(k,x,y,z,ry=0,len=5,w=1,dur=.9){if(k<0||k>dur)return;const g=SZ[sz++%2];g.visible=true;g.position.set(x,y,z);g.rotation.set(0,ry,0);const p=k/dur;g.b.forEach(([o,a,b,c,d],i)=>{const e=1-Math.pow(1-Math.min(1,p*(1.1+a*.5)),3),r=e*len*(.25+.75*a);o.position.set((b-.5)*r*.7*w,(c-.45)*r*.6*w-p*p*.8,r);o.scale.setScalar((i%4?1.5:.28)*w*(.3+e*.9)*(.6+d*.7));o.material.opacity=(i%4?.5:.95)*(1-p*p)})},
+ // shock ring, flat on the ground or upright
+ ring(k,x,y,z,r=14,dur=.8,up=0,i=0){if(k<0||k>dur)return;const m=RG[i],p=k/dur;m.visible=true;m.position.set(x,y,z);m.rotation.x=up?0:1.5708;m.scale.setScalar(.3+r*(1-Math.pow(1-p,2)));m.material.opacity=.8*(1-p)},
  // jet of fire from (x,y,z) towards yaw ry and pitch rp, len long
  flame(t,x,y,z,ry=0,len=6,rp=0,w=1,second=0){const g=second?F2:F;if(len<=.05)return;g.visible=true;g.position.set(x,y,z);g.rotation.set(0,ry,0);g.b.forEach(([o,a,b,c],i)=>{const k=(a+t*(1.6+b*.6))%1,d=k*len;o.position.set((b-.5)*k*1.9*w,(c-.5)*k*1.6*w+k*k*.8+d*Math.sin(rp),d*Math.cos(rp));o.scale.setScalar(2.3*(.2+k*.75*w)*(1-Math.pow(k,4))*(.7+c*.5));o.material.opacity=.95*(1-k*k)})},
  // upright campfire-style blaze
