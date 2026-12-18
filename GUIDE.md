@@ -35,6 +35,15 @@ Keep the blocky 3D toy look, the big one-word captions and original music. Since
 
 ChatGPT reads the list once a day at 9 AM, so everything must be handed over before then. If the plan's usage runs low, quality comes before number: skip a slot and say so rather than hand over something weaker.
 
+### Save usage, keep the quality
+Rendering costs computer time, not usage. Reading long files, looking at many pictures and checking a render again and again is what costs.
+- Read GUIDE, FORMATS, CAST, PLACES and STORIES once. For code, read only episodes/006/shots.js. Do not print stage.js, town.js, beasts.js or places*.js in full: grep for the one function you need.
+- Reuse the kit's people, animals, places, props and effects. Build one new star thing per video and recolour or re-dress the rest.
+- Write script.json and shots.js each in one go. Change them with small edits, never by printing or rewriting the whole file.
+- Pictures: one full contact sheet, fix everything you see in one batch, then one small sheet with only the changed shots and at most 4 stills at full size. A third round only for a real fault.
+- Waiting for a render: one command that sleeps and checks inside itself for up to 10 minutes. No comments in between, no other checks.
+- Send long command output through tail or grep.
+
 ### Claim first, so two runs never make the same thing
 As soon as the idea is chosen: pull "kit", take the next free episode number, add its row to STORIES.md with "IN PROGRESS", the slot and the idea, commit and push. If the push is refused, pull and look again. Commit and push script.json and shots.js when they work, before rendering, so that an interrupted run can be finished. If STORIES.md already has an IN PROGRESS row for your own slot that is more than 3 hours old, finish that episode instead of starting a new one.
 
