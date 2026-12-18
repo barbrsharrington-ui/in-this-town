@@ -1,0 +1,1141 @@
+{
+"title": "In This Town, Nobody Can Open the Door",
+"narrator": "nico",
+"music": "bouncy",
+"twist": "locked",
+"speed": 0.99,
+"tail": 0.9,
+"cap": {
+"size": 80,
+"color": "#e4f53c",
+"keep": [
+"Doug",
+"Susan",
+"Nico",
+"I"
+]
+},
+"music2": [
+[
+"sneaky",
+"wizard+0",
+"moved+0"
+],
+[
+"epic",
+"bell+0",
+"didnt+0"
+]
+],
+"mute": [
+[
+"@knock+0.1",
+"sleep+0"
+],
+[
+"@moved",
+"bell+0"
+],
+[
+"didnt+0",
+"hungry+0"
+],
+[
+"@backwards",
+"@hundred:1"
+]
+],
+"shots": [
+{
+"id": "wide",
+"lines": [
+{
+"t": "In this town, there's a door.",
+"gap": 0.2
+}
+]
+},
+{
+"id": "tall",
+"lines": [
+{
+"t": "It's ten stories tall, and it isn't attached to anything.",
+"gap": 0.1
+}
+]
+},
+{
+"id": "behind",
+"lines": [
+{
+"t": "You can walk around it.",
+"gap": 0.1
+},
+{
+"t": "There's nothing back there.",
+"gap": 0.3
+}
+]
+},
+{
+"id": "never",
+"lines": [
+{
+"t": "But in a hundred years, nobody has ever opened it.",
+"gap": 0.15
+}
+]
+},
+{
+"id": "doug",
+"lines": [
+{
+"t": "That's Doug.",
+"gap": 0.12
+},
+{
+"t": "He's been pushing since he was six.",
+"gap": 0.15
+}
+]
+},
+{
+"id": "arm",
+"lines": [
+{
+"t": "He's seventy years old now.",
+"gap": 0.15
+},
+{
+"t": "He has one very big arm.",
+"gap": 0.35
+}
+]
+},
+{
+"id": "nico",
+"lines": [
+{
+"t": "My name is Nico, and in our town, everybody pushes.",
+"gap": 0.1
+}
+]
+},
+{
+"id": "school",
+"lines": [
+{
+"t": "We push before school.",
+"gap": 0.08
+}
+]
+},
+{
+"id": "bed",
+"lines": [
+{
+"t": "We push before bed.",
+"gap": 0.08
+}
+]
+},
+{
+"id": "wed",
+"lines": [
+{
+"t": "At weddings, you kiss, and then you push.",
+"gap": 0.3
+}
+]
+},
+{
+"id": "gold",
+"lines": [
+{
+"t": "Some people say there's treasure behind it.",
+"gap": 0.08
+}
+]
+},
+{
+"id": "teach",
+"lines": [
+{
+"t": "My teacher says it's a dragon.",
+"gap": 0.08
+}
+]
+},
+{
+"id": "uncle",
+"lines": [
+{
+"t": "My uncle thinks it's his old boss.",
+"gap": 0.35
+}
+]
+},
+{
+"id": "tried",
+"lines": [
+{
+"t": "People have tried everything.",
+"gap": 0.08
+}
+]
+},
+{
+"id": "ladder",
+"lines": [
+{
+"t": "Really tall ladders.",
+"gap": 0.06
+}
+]
+},
+{
+"id": "laser",
+"lines": [
+{
+"t": "Lasers.",
+"gap": 0.06
+}
+]
+},
+{
+"id": "polite",
+"lines": [
+{
+"t": "A very polite knock.",
+"gap": 0.7
+}
+]
+},
+{
+"id": "back",
+"lines": [
+{
+"t": "Something knocked back.",
+"gap": 0.9
+}
+]
+},
+{
+"id": "sleep",
+"lines": [
+{
+"t": "Nobody slept for a week.",
+"gap": 0.3
+}
+]
+},
+{
+"id": "wizard",
+"lines": [
+{
+"t": "The mayor hired a wizard.",
+"gap": 0.12
+}
+]
+},
+{
+"id": "poof",
+"lines": [
+{
+"t": "He turned the door into a door.",
+"gap": 0.4
+}
+]
+},
+{
+"id": "strong",
+"lines": [
+{
+"t": "A strongman came from the city.",
+"gap": 0.1
+},
+{
+"t": "He pushed for an hour.",
+"gap": 0.15
+}
+]
+},
+{
+"id": "florist",
+"lines": [
+{
+"t": "Now he's a florist.",
+"gap": 0.4
+}
+]
+},
+{
+"id": "goat",
+"lines": [
+{
+"t": "And me? I have a goat.",
+"gap": 0.12
+},
+{
+"t": "Her name is Susan.",
+"gap": 0.3
+}
+]
+},
+{
+"id": "eats",
+"lines": [
+{
+"t": "Susan doesn't push.",
+"gap": 0.15
+},
+{
+"t": "Susan eats.",
+"gap": 0.15
+}
+]
+},
+{
+"id": "ate1",
+"lines": [
+{
+"t": "She ate the whole ladder.",
+"gap": 0.06
+}
+]
+},
+{
+"id": "ate2",
+"lines": [
+{
+"t": "She ate the laser.",
+"gap": 0.06
+}
+]
+},
+{
+"id": "ate3",
+"lines": [
+{
+"t": "She ate the wizard's hat.",
+"gap": 0.15
+}
+]
+},
+{
+"id": "vines",
+"lines": [
+{
+"t": "But mostly, she eats the vines on the door.",
+"gap": 0.3
+}
+]
+},
+{
+"id": "moved",
+"lines": [
+{
+"t": "Then last week, the door moved.",
+"gap": 0.35
+}
+]
+},
+{
+"id": "inch",
+"lines": [
+{
+"t": "One inch. Toward us.",
+"gap": 0.6
+}
+]
+},
+{
+"id": "push1",
+"lines": [
+{
+"t": "Something was pushing back.",
+"gap": 0.45
+}
+]
+},
+{
+"id": "bell",
+"lines": [
+{
+"t": "So the mayor rang the bell.",
+"gap": 0.1
+}
+]
+},
+{
+"id": "march",
+"lines": [
+{
+"t": "The whole town, all at once.",
+"gap": 0.1
+},
+{
+"t": "Doug. The florist. Even the wizard.",
+"gap": 0.2
+}
+]
+},
+{
+"id": "day",
+"lines": [
+{
+"t": "We pushed all day.",
+"gap": 0.1
+}
+]
+},
+{
+"id": "night",
+"lines": [
+{
+"t": "We pushed all night.",
+"gap": 0.1
+}
+]
+},
+{
+"id": "crack",
+"lines": [
+{
+"t": "The ground cracked.",
+"gap": 0.08
+}
+]
+},
+{
+"id": "shoes",
+"lines": [
+{
+"t": "My shoes caught fire.",
+"gap": 0.25
+}
+]
+},
+{
+"id": "didnt",
+"lines": [
+{
+"t": "And the door did not move.",
+"gap": 0.6
+}
+]
+},
+{
+"id": "sat",
+"lines": [
+{
+"t": "Everybody sat down.",
+"gap": 0.12
+},
+{
+"t": "Doug cried into his big arm.",
+"gap": 0.4
+}
+]
+},
+{
+"id": "hungry",
+"lines": [
+{
+"t": "And that's when Susan got hungry.",
+"gap": 0.3
+}
+]
+},
+{
+"id": "bite",
+"lines": [
+{
+"t": "She walked up to the door. She bit the handle.",
+"gap": 0.2
+}
+]
+},
+{
+"id": "backw",
+"lines": [
+{
+"t": "And she walked backwards.",
+"gap": 0.5
+}
+]
+},
+{
+"id": "click",
+"lines": [
+{
+"t": "Click.",
+"gap": 1.1
+}
+]
+},
+{
+"id": "open",
+"lines": [
+{
+"t": "A hundred years, and it was never even locked.",
+"gap": 0.35
+}
+]
+},
+{
+"id": "town2",
+"lines": [
+{
+"t": "And behind the door was another town.",
+"gap": 0.15
+}
+]
+},
+{
+"id": "all",
+"lines": [
+{
+"t": "Five hundred people, all pushing.",
+"gap": 0.3
+}
+]
+},
+{
+"id": "fall",
+"lines": [
+{
+"t": "They fell on their faces.",
+"gap": 0.5
+}
+]
+},
+{
+"id": "dougs",
+"lines": [
+{
+"t": "Their Doug looked at our Doug.",
+"gap": 0.3
+}
+]
+},
+{
+"id": "five",
+"lines": [
+{
+"t": "They high fived.",
+"gap": 0.25
+},
+{
+"t": "It broke a window.",
+"gap": 0.3
+}
+]
+},
+{
+"id": "how",
+"lines": [
+{
+"t": "How did you open it?",
+"gap": 0.15,
+"who": "deep"
+}
+]
+},
+{
+"id": "pull",
+"lines": [
+{
+"t": "We pulled, I said.",
+"gap": 0.15
+}
+]
+},
+{
+"id": "wrote",
+"lines": [
+{
+"t": "They wrote that down.",
+"gap": 0.35
+}
+]
+},
+{
+"id": "now",
+"lines": [
+{
+"t": "Now it's one big town, with two mayors, and a door we never close.",
+"gap": 0.25
+}
+]
+},
+{
+"id": "second",
+"lines": [
+{
+"t": "And at the far end of their field, there's another door.",
+"gap": 0.2
+}
+]
+},
+{
+"id": "sign2",
+"lines": [
+{
+"t": "It says, do not open.",
+"gap": 0.3
+}
+]
+},
+{
+"id": "eat2",
+"lines": [
+{
+"t": "Susan is already eating it.",
+"gap": 0.4
+}
+]
+},
+{
+"id": "and",
+"lines": [
+{
+"t": "And you?",
+"gap": 0.2
+},
+{
+"t": "The answer was on our door the whole time.",
+"gap": 0.2
+}
+]
+},
+{
+"id": "first",
+"lines": [
+{
+"t": "Since the very first shot.",
+"gap": 0.25
+}
+]
+},
+{
+"id": "sign",
+"lines": [
+{
+"t": "Did you read it?",
+"gap": 1.2
+}
+]
+}
+],
+"sfx": [
+[
+"whoosh",
+"wide+0",
+1,
+0.7
+],
+[
+"thud",
+"@door:0",
+0.9
+],
+[
+"thud",
+"doug+0",
+0.6
+],
+[
+"creak",
+"doug+0.5",
+0.4
+],
+[
+"boing",
+"@big",
+0.7
+],
+[
+"pop",
+"nico+0.05",
+0.6
+],
+[
+"ding",
+"school+0.1",
+0.5
+],
+[
+"thud",
+"school+0.6",
+0.6
+],
+[
+"thud",
+"bed+0.6",
+0.6
+],
+[
+"sparkle",
+"@kiss",
+0.6
+],
+[
+"thud",
+"@push:2",
+0.9
+],
+[
+"sparkle",
+"@treasure",
+0.8
+],
+[
+"riser",
+"teach+0.2",
+0.8,
+0.6
+],
+[
+"thud",
+"@dragon",
+1
+],
+[
+"honk",
+"@boss",
+0.6
+],
+[
+"pop",
+"ladder+0",
+0.8
+],
+[
+"crack",
+"ladder+0.25",
+0.6
+],
+[
+"laser",
+"laser+0.02",
+0.9
+],
+[
+"laser",
+"laser+0.2",
+0.9
+],
+[
+"knock",
+"@knock",
+0.5
+],
+[
+"boom",
+"back+0.5",
+1
+],
+[
+"knock",
+"back+0.55",
+1.6
+],
+[
+"thunder",
+"back+0.6",
+0.5
+],
+[
+"tick",
+"sleep+0.2",
+0.8
+],
+[
+"tick",
+"sleep+0.7",
+0.8
+],
+[
+"magic",
+"poof+0",
+0.9
+],
+[
+"pop",
+"@door:2",
+0.9
+],
+[
+"fail",
+"poof+1.2",
+0.4
+],
+[
+"thud",
+"strong+0",
+1
+],
+[
+"creak",
+"@hour",
+0.5
+],
+[
+"sparkle",
+"florist+0.05",
+0.7
+],
+[
+"ding",
+"florist+0.2",
+0.5
+],
+[
+"boing",
+"goat+0.5",
+0.5
+],
+[
+"crack",
+"@eats:0",
+0.6
+],
+[
+"crack",
+"ate1+0.35",
+0.9
+],
+[
+"crack",
+"ate2+0.35",
+0.9
+],
+[
+"laser",
+"ate2+0.4",
+0.5
+],
+[
+"crack",
+"ate3+0.35",
+0.9
+],
+[
+"crack",
+"vines+0.5",
+0.5
+],
+[
+"crack",
+"vines+1.1",
+0.5
+],
+[
+"crack",
+"vines+1.6",
+0.5
+],
+[
+"creak",
+"@moved",
+1
+],
+[
+"boom",
+"@moved",
+0.9
+],
+[
+"tick",
+"@inch",
+1
+],
+[
+"thud",
+"@toward",
+1.1
+],
+[
+"thud",
+"push1+0.2",
+1
+],
+[
+"thud",
+"push1+0.8",
+1
+],
+[
+"ding",
+"@bell",
+1
+],
+[
+"gong",
+"@bell",
+0.8
+],
+[
+"ding",
+"@bell+0.4",
+0.9
+],
+[
+"thud",
+"@doug:1",
+0.9
+],
+[
+"sparkle",
+"@florist:1",
+0.4
+],
+[
+"magic",
+"@wizard:1",
+0.4
+],
+[
+"creak",
+"day+0.2",
+0.5
+],
+[
+"creak",
+"night+0.2",
+0.5
+],
+[
+"crack",
+"@cracked",
+1.2
+],
+[
+"thud",
+"@cracked",
+1
+],
+[
+"whoosh",
+"@fire",
+0.9,
+1
+],
+[
+"pop",
+"@fire",
+0.7
+],
+[
+"thud",
+"didnt+0.1",
+0.5
+],
+[
+"thud",
+"@sat",
+0.9
+],
+[
+"fail",
+"@cried",
+0.4
+],
+[
+"boing",
+"@hungry",
+0.5
+],
+[
+"step",
+"bite+0.2",
+0.7
+],
+[
+"step",
+"bite+0.6",
+0.7
+],
+[
+"step",
+"bite+1",
+0.7
+],
+[
+"pop",
+"@bit",
+1
+],
+[
+"step",
+"backw+0.3",
+0.8
+],
+[
+"step",
+"backw+0.7",
+0.8
+],
+[
+"step",
+"backw+1.1",
+0.8
+],
+[
+"tick",
+"@click",
+1.5
+],
+[
+"stamp",
+"@click",
+0.9
+],
+[
+"creak",
+"@click+0.35",
+1.2
+],
+[
+"riser",
+"@click+0.3",
+1,
+1
+],
+[
+"boom",
+"open+0",
+0.9
+],
+[
+"magic",
+"open+0.1",
+0.6
+],
+[
+"cheer",
+"town2+0.3",
+1.6,
+0.5
+],
+[
+"whoosh",
+"fall+0",
+0.6,
+1
+],
+[
+"thud",
+"@fell",
+1.3
+],
+[
+"thud",
+"@fell+0.15",
+1.1
+],
+[
+"thud",
+"@faces",
+1.2
+],
+[
+"tick",
+"dougs+0.5",
+0.8
+],
+[
+"stamp",
+"@fived",
+1.5
+],
+[
+"crack",
+"@window",
+1.3
+],
+[
+"splash",
+"@window",
+0.5
+],
+[
+"pop",
+"@pulled",
+0.8
+],
+[
+"scratch",
+"wrote+0.2",
+0.4
+],
+[
+"cheer",
+"now+0.1",
+2,
+0.7
+],
+[
+"ding",
+"now+0.2",
+0.5
+],
+[
+"gong",
+"@another:1",
+0.6
+],
+[
+"tick",
+"@do",
+0.9
+],
+[
+"stamp",
+"@not:1",
+0.9
+],
+[
+"stamp",
+"@open:1",
+0.9
+],
+[
+"crack",
+"eat2+0.3",
+0.8
+],
+[
+"crack",
+"eat2+0.8",
+0.8
+],
+[
+"pop",
+"and+0",
+0.7
+],
+[
+"riser",
+"first+0",
+1.2,
+0.6
+],
+[
+"stamp",
+"@read",
+1
+],
+[
+"ding",
+"@read+0.1",
+1
+],
+[
+"sparkle",
+"@read+0.1",
+0.8
+]
+]
+}
