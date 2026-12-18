@@ -1,5 +1,6 @@
 """python3 make.py EP voice | still | sheet | render | join   (see GUIDE.md)"""
-import sys,json,re,os,subprocess as sp,difflib,numpy as np
+import sys,json,re,os,shutil,subprocess as sp,difflib,numpy as np
+if os.name=="nt" and not sys.flags.utf8_mode:sys.exit(sp.call([sys.executable,"-X","utf8",*sys.argv]))
 H=os.path.dirname(os.path.abspath(__file__));os.chdir(H);ep,cmd=sys.argv[1:3];E=f'episodes/{ep}';W=f'work/{ep}';os.makedirs(W,exist_ok=True);J=json.load(open(E+'/script.json'))
 # voices: sid = stock voice, up = pitch, fx = robot|radio|ghost|cave, col = caption colour. Any of them can narrate: "narrator":"zoe" in script.json
 VO={'hero':dict(sid=5,speed=1.0,up=1.3),'mom':dict(sid=0,speed=1.08),'dad':dict(sid=7,speed=1.0),'girl':dict(sid=1,speed=1.1),'old':dict(sid=9,speed=.95),'mayor':dict(sid=6,speed=1.0),'monster':dict(sid=9,speed=1.15,up=.86),
@@ -21,7 +22,7 @@ def voice():
     def take(t,o):
         best=None;L=t.split()
         for _ in range(4):
-            w=resample_poly(gen(t,o['sid'],o['speed']*J.get('speed',1),16),100,int(o.get('up',1)*100)).astype(np.float32);a=np.abs(w);i=np.where(a>.015*a.max())[0];w=w[max(0,i[0]-400):i[-1]+1500];sf.write('/tmp/l.wav',w,SR);r=asr('/tmp/l.wav')
+            w=resample_poly(gen(t,o['sid'],o['speed']*J.get('speed',1),16),100,int(o.get('up',1)*100)).astype(np.float32);a=np.abs(w);i=np.where(a>.015*a.max())[0];w=w[max(0,i[0]-400):i[-1]+1500];sf.write(W+'/l.wav',w,SR);r=asr(W+'/l.wav')
             m=difflib.SequenceMatcher(None,[nz(x) for x in L],[nz(x[0]) for x in r],autojunk=False);hit={b.a+j:r[b.b+j] for b in m.get_matching_blocks() for j in range(b.size)};sc=len(hit)/len(L)
             if best is None or sc>best[0]:best=(sc,w,hit,' '.join(x[0] for x in r))
             if sc==1:break
@@ -116,13 +117,28 @@ def mix():
     vr=np.sqrt((v[np.abs(v)>.01]**2).mean())*.85;k=int(tw*SR);mus*=vr*10**(-10.5/20)/np.sqrt((mus[k:k+8*SR]**2).mean());hp=sosfilt(butter(2,85,'high',fs=SR,output='sos'),v);pres=sosfilt(butter(1,[2600,6500],'band',fs=SR,output='sos'),hp);warm=sosfilt(butter(1,[140,320],'band',fs=SR,output='sos'),hp);v=hp+.42*pres+.18*warm;e2=np.sqrt(np.convolve(v[::48]**2,np.ones(20)/20,'same'));e2=np.interp(np.arange(n),np.arange(len(e2))*48,e2);v=v*np.minimum(1,(np.maximum(e2,1e-4)/.16)**-.38);v/=np.abs(v).max();d=int(.016*SR);room=np.zeros(n);
     for dl,gn in((.011,.10),(.019,.08),(.031,.055),(.047,.035)):q=int(dl*SR);room[q:]+=v[:-q]*gn
     v=v+f(room,4200);v/=np.abs(v).max();x=v*.85+mus*(1-.3*np.clip(env/.08,0,1))+np.tanh(fx[:n])*.3;m=SR//4;x[-m:]*=np.linspace(1,0,m);x=np.tanh(x*1.1)/1.05;sf.write(W+'/mix.wav',np.stack([x,x],1),SR)
+def FF():
+    f=os.environ.get('FFMPEG') or shutil.which('ffmpeg')
+    if not f:import imageio_ffmpeg;f=imageio_ffmpeg.get_ffmpeg_exe()
+    os.environ['FFMPEG']=f;return f
+def grid(fs,out,w=210,cols=9):
+    from PIL import Image
+    I=[Image.open(f) for f in fs];h=round(w*I[0].height/I[0].width);o=Image.new('RGB',(cols*(w+6),-(-len(I)//cols)*(h+6)),'white')
+    for i,m in enumerate(I):o.paste(m.convert('RGB').resize((w,h)),(i%cols*(w+6)+3,i//cols*(h+6)+3))
+    o.save(out,quality=88)
+FF()
 def node(*a):sp.run(['node','run.mjs',ep,*map(str,a)],check=True)
 T=lambda:json.load(open(E+'/timing.json'))
 if cmd=='voice':voice()
 elif cmd in('still','sheet'):
-    ts=sys.argv[3:] or [round(s['a']+(s['b']-s['a'])*q,2) for s in T()['shots'] for q in(.3,.88)];node('still',*ts);sp.run(['montage',*[f'{W}/s_{t}.jpg' for t in ts],'-tile','9x','-geometry','210x+3+3',W+'/sheet.jpg'],check=True);print(W+'/sheet.jpg')
+    ts=sys.argv[3:] or [round(s['a']+(s['b']-s['a'])*q,2) for s in T()['shots'] for q in(.3,.88)];node('still',*ts);grid([f'{W}/s_{t}.jpg' for t in ts],W+'/sheet.jpg');print(W+'/sheet.jpg')
 elif cmd=='render':
     n=round(T()['dur']*30);h=n//2;[os.path.exists(f'{W}/{x}.mp4') and os.remove(f'{W}/{x}.mp4') for x in'ab'];P=[sp.Popen(['node','run.mjs',ep,'video',str(a),str(b),f'{W}/{o}.mp4']) for a,b,o in((0,h,'a'),(h,n,'b'))];sys.exit(max(p.wait() for p in P))
 elif cmd=='join':
-    mix();open(W+'/l.txt','w').write('file a.mp4\nfile b.mp4\n');o=f'{W}/{ep}.mp4';sp.run(f'ffmpeg -y -loglevel error -f concat -safe 0 -i {W}/l.txt -i {W}/mix.wav -map 0:v -map 1:a -c:v copy -af loudnorm=I=-14:TP=-1.5:LRA=11 -ar 48000 -c:a aac -b:a 192k -shortest -movflags +faststart {o} && ffprobe -v error -show_entries format=duration,size -of csv {o} && ffmpeg -y -loglevel error -i {o} -vn {W}/f.wav',shell=True,check=True)
+    mix();open(W+'/l.txt','w').write('file a.mp4\nfile b.mp4\n');o=f'{W}/{ep}.mp4';ff=[FF(),'-y','-loglevel','error'];sp.run([*ff,'-f','concat','-safe','0','-i',W+'/l.txt','-i',W+'/mix.wav','-map','0:v','-map','1:a','-c:v','copy','-af','loudnorm=I=-14:TP=-1.5:LRA=11','-ar','48000','-c:a','aac','-b:a','192k','-shortest','-movflags','+faststart',o],check=True);sp.run([*ff,'-i',o,'-c:v','libx264','-preset','medium','-crf','24','-maxrate','4M','-bufsize','8M','-pix_fmt','yuv420p','-c:a','aac','-b:a','160k','-movflags','+faststart',f'{W}/{ep}_small.mp4'],check=True);print(o,round(os.path.getsize(o)/1e6,1),'MB, small copy',round(os.path.getsize(f'{W}/{ep}_small.mp4')/1e6,1),'MB');sp.run([*ff,'-i',o,'-vn',W+'/f.wav'],check=True)
     from asr import words;print('HEARD:',' '.join(w[0] for w in words(W+'/f.wav')))
+elif cmd=='all':
+    me=[sys.executable,'-X','utf8',os.path.join(H,'make.py'),ep]
+    for c in('voice','sheet','render','join'):
+        print('\n== '+c,flush=True);x=sp.call(me+[c])
+        if x:sys.exit(x)
