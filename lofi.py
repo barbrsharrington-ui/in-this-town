@@ -1,6 +1,8 @@
 import numpy as np
 from scipy.signal import butter,sosfilt,fftconvolve
-def make(dur,turn,end,SR=48000):
+def make(dur,turn,end,SR=48000,mood='lofi',seed=0):
+    if mood!='lofi':
+        import moods;return moods.make(dur,turn,end,SR,mood,seed)
     """original lo-fi bedroom-pop cue, E major, 96 bpm: wobbly keys, round bass, soft drum machine; drums drop out at `turn`, then return fuller"""
     rng=np.random.default_rng(29);n=int((dur+3)*SR);b=60/96;hz=lambda m:440*2**((m-69)/12)
     F=lambda x,c,k='low':sosfilt(butter(2,c,k,fs=SR,output='sos'),x);keys=np.zeros(n);rest=np.zeros(n)

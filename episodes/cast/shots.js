@@ -1,0 +1,5 @@
+// The cast line-up: every new character, four at a time. Not an episode. python3 make.py cast sheet 1 3 5 ...
+const G=[["zuri", "kai", "pip", "rosa"], ["moose", "dot", "slim", "chef"], ["knight", "queen", "king", "wizard"], ["pirate", "diver", "astro", "ninja"], ["detective", "rocker", "nerdy", "viking"], ["gamer", "farmer", "hoodie", "coach"], ["nan", "twinA", "skelly", "vamp"], ["goose", "cat", "robo", "twinB"], ["chicken", "penguin", "owl", "crow"], ["duck", "blackcat", "dog", "fox"], ["raccoon", "goat", "pig", "rusty"], ["slime", "pinkslime", "ghost", "alien"], ["bluealien", "dragon"], ["bear"], ["reddragon"], ["yeti"], ["swamp"]];
+export default ({C,lit,cast})=>({still:1,sets:{},shots:Object.fromEntries(G.map((g,i)=>['g'+i,u=>{lit('day',0,0);const K=['smile','grin','angry','sus','shock','laugh','cry','wow','smug','worry'];
+if(g.length==1){cast[g[0]].at(0,0,0,-.2).ex(K[i%10]);if(g[0]=='yeti'||g[0]=='swamp')cast[g[0]].root.scale.setScalar(1);C(1,7,30,0,6,0,46);return}
+g.forEach((n,k)=>{const p=cast[n];p.at(k%2?2.3:-2.3,k<2?5.6:0,k<2?-5:1.5,k%2?-.3:.3).idle(u+k).ex(K[(i+k)%10],['flat','up','mad','sad'][k]);});C(0,6.5,21,0,5.6,0,46)}]))});
