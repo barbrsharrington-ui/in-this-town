@@ -32,3 +32,9 @@ shake(u,when,strength) for hits · cut(u) whip-pan at the start of a shot · pos
 - FX.sneeze(k,x,y,z,yaw,len,w) cloud, k = seconds since it started · FX.ring(k,x,y,z,r) shock ring
 - script.json: "big":1.5 on a line = big caption, "sp":0.7 = slower line, "mute":[[from,to]] = music drops out, "music2":[[mood,from,to]] = other music for a part. shots.js may return over:{id(g,u,W,H)} to draw text on top (end card in 005)
 - More sounds: inhale sneeze megasneeze stamp quack scratch. More voices: pickle, baron
+## The 2026-12-17 upgrade (use it)
+- People have elbows, knees, hands, noses, ears and 3D brows. Elbows and knees follow the arm and leg by themselves; `bend(left,right)` sets the elbows by hand (0 = straight, 1.3 = folded). Call it when a raised fist would hide a face.
+- `iris:0..4` on a person = brown, blue, green, violet, amber eyes. `look(x,y)` takes quarter steps.
+- `roll(r)` tilts the camera (0.05-0.09), good for villains.
+- In shots.js return `life:1` so townspeople walk on the pavements of the town set, and `quiet:[shot ids]` where the street must be empty. Return `mb:{id:2..4}` for motion blur in fast shots (costs render time).
+- The town is x -7..7 road, kerb things at 8-10, trees 13, houses 19, town hall at x=27 z=-36, bunting at z -14, -27, -58.

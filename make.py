@@ -113,7 +113,9 @@ def mix():
         a,b=when(a),when(b);x2=make(T['dur'],b+9,b,mood=m2,seed=int(ep)+1);x2=np.pad(x2[:n],(0,max(0,n-len(x2))));g=ramp(a,b,.3);mus=mus/np.abs(mus).max()*(1-g)+x2/np.abs(x2).max()*g
     for a,b in J.get('mute',[]):mus=mus*(1-ramp(when(a),when(b),.08))
     env=np.convolve(np.abs(v)[::480],np.ones(25)/25,'same');env=np.interp(np.arange(n),np.arange(len(env))*480,env)
-    vr=np.sqrt((v[np.abs(v)>.01]**2).mean())*.85;k=int(tw*SR);mus*=vr*10**(-10.5/20)/np.sqrt((mus[k:k+8*SR]**2).mean());x=v*.85+mus*(1-.3*np.clip(env/.08,0,1))+np.tanh(fx[:n])*.3;m=SR//4;x[-m:]*=np.linspace(1,0,m);x=np.tanh(x*1.1)/1.05;sf.write(W+'/mix.wav',np.stack([x,x],1),SR)
+    vr=np.sqrt((v[np.abs(v)>.01]**2).mean())*.85;k=int(tw*SR);mus*=vr*10**(-10.5/20)/np.sqrt((mus[k:k+8*SR]**2).mean());hp=sosfilt(butter(2,85,'high',fs=SR,output='sos'),v);pres=sosfilt(butter(1,[2600,6500],'band',fs=SR,output='sos'),hp);warm=sosfilt(butter(1,[140,320],'band',fs=SR,output='sos'),hp);v=hp+.42*pres+.18*warm;e2=np.sqrt(np.convolve(v[::48]**2,np.ones(20)/20,'same'));e2=np.interp(np.arange(n),np.arange(len(e2))*48,e2);v=v*np.minimum(1,(np.maximum(e2,1e-4)/.16)**-.38);v/=np.abs(v).max();d=int(.016*SR);room=np.zeros(n);
+    for dl,gn in((.011,.10),(.019,.08),(.031,.055),(.047,.035)):q=int(dl*SR);room[q:]+=v[:-q]*gn
+    v=v+f(room,4200);v/=np.abs(v).max();x=v*.85+mus*(1-.3*np.clip(env/.08,0,1))+np.tanh(fx[:n])*.3;m=SR//4;x[-m:]*=np.linspace(1,0,m);x=np.tanh(x*1.1)/1.05;sf.write(W+'/mix.wav',np.stack([x,x],1),SR)
 def node(*a):sp.run(['node','run.mjs',ep,*map(str,a)],check=True)
 T=lambda:json.load(open(E+'/timing.json'))
 if cmd=='voice':voice()
