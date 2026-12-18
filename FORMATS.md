@@ -31,6 +31,15 @@ And always:
 | Last day / first day | school, job, retirement of a villain |
 | Backwards | start with the disaster, go back step by step |
 
+## The owner's favourite format (2026-12-17): see episode 006
+He sent a reference and said he likes its look, voice and story. Use this shape often, always with a brand-new idea:
+- One giant impossible thing the whole town is obsessed with, shown in shot one. How it works, who does what, what people tried.
+- Deadpan one-line jokes, a new shot every 1.5-2 seconds (50-60 shots in 85-115 seconds, 300-400 words, about 210 words a minute).
+- A hero with a small weird pet, whose odd habit solves everything later.
+- The whole town tries together and fails. Silence. Then the small thing nobody noticed does it.
+- The answer is hidden in plain sight from the first shot, and the last lines tell viewers to go back and look.
+- narrator `nico`, "cap":{"size":80,"color":"#e4f53c","keep":[names]}, skies `lit('vivid'|'gold'|'deep')`, PL.motes(t,x,z) for drifting bits.
+
 ## Story types
 Powers and rankings · Adventure · Spooky (tense, never gory, nobody is shown being hurt) · Mystery · Rivalry · Meme · Friendship · Underdog · Heist · Comedy of errors · Strange rule (rare) · Part 2 of one that did well
 

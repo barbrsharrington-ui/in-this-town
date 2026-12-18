@@ -16,6 +16,7 @@ Set name goes in `sets` in shots.js, for example `sets:{hook:'city'}`. `const X=
 | ship | deck of a pirate ship, mast, striped sail, wheel, cannons; call PL.sail(u) | noon, dusk, moon |
 | reef | sea floor with coral, kelp, fish, stone arch; call PL.swim(u) | sea |
 | desert | western street: saloon, bank, jail, store, cacti; call PL.tumble(u) | day, noon, dusk, moon |
+| door | field with a giant ten-storey door; PL.swing(angle), PL.vines(0..64), PL.other.visible (town behind it), PL.beam, PL.door2, PL.bell, PL.stall, PL.leaf.visible=false to film from inside the door | vivid, gold, deep, storm |
 | kitchen, night, bedroom, classroom, hall | indoor rooms at x=1000, 1100, 1200, 1300, 1400 | in, night, dark |
 
 New place: add a block to places.js the same way (own x, at least 1000 from the others), add its x to PX, draw it, look at it, then add a row here.
