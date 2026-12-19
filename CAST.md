@@ -21,6 +21,7 @@ Recolour one: `BE.critter(S,{fur,belly,ears:'cat|flop|round|side',tail:'long|bus
 ## Faces: ex(kind, brow)
 smile flat sad worry shock talk grin laugh angry cry sus sleepy smug wow; brow flat sad mad up. `look(x,y)` turns the eyes (-1..1), call it before ex. `talk(u)` moves the mouth with the real voice, so use it on whoever is speaking in that shot.
 ## Voices ("narrator" in script.json, or "who" on a line)
+The narrator is always `nico` (voice of 006, owner's choice). The rest are for other characters:
 hero (the first male narrator), teen, calm, deep, dad, mayor, pirate, old (men) · zoe, lady, girl, mom, queen, granny (women) · kid, tiny · goose, robot, alien, ghost, radio, giant, monster. Everyone but the narrator gets their own caption colour.
 ## Music ("music" in script.json)
 lofi, bouncy, sneaky, spooky, epic, space, desert. The tune is different for every episode number.

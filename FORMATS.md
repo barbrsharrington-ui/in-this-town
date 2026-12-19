@@ -1,13 +1,16 @@
 # Story variety
 The owner said on 2026-12-17 that the videos were way too similar. Being different from the last videos now matters as much as being good. It is not enough to change the rule in the same template.
 
+## The narrator is always `nico` (owner, 2026-12-18)
+The owner asked to keep the voice of the door video (006). Every video uses `"narrator":"nico"`, with the same voice settings. This beats every other line about voices, here or in a task prompt. The other characters keep their own, different voices. In formats without a narrator or with a special one (radio, calm), `nico` speaks the main part. Variety comes from everything else.
+
 ## The variety check (do this before writing)
-Look at the last 5 rows of STORIES.md and at the newest videos on the channel. The new video must differ from EACH of the last 3 in at least six of these eight:
-lead character · narrator voice · format · story type · main place · music · opening words · how it ends
+Look at the last 5 rows of STORIES.md and at the newest videos on the channel. The new video must differ from EACH of the last 3 in at least six of these seven:
+lead character · format · story type · main place · music · opening words · how it ends
 And always:
 - The lead is not the boy in the yellow hoodie (`hero`) more than once in ten videos. At least every second lead is not a human. Do not reuse a lead within 8 videos, except in a Part 2.
 - "In this town/village/..., everyone/every..." opens at most one video in ten. The same goes for a story about a strange rule.
-- At least two voices speak. The narrator is the male voice `hero`, `calm`, `teen` or `deep` in about half the videos, and someone else in the rest.
+- At least two voices speak: the narrator `nico` and at least one other character.
 - Do not end on "but last night..." or a countdown again unless the last five did not.
 - The title does not start like the last three titles.
 
