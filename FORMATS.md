@@ -76,3 +76,5 @@ Search the web for what is trending THIS week with kids and teens. One or two pe
 - A knight guards a door for 40 years. He never asked what is behind it. Nan did. (Mystery, castle)
 - The owl who cannot stay awake at night gets the night watch job. (Comedy of errors, camp)
 - The alien came to invade, but the bus was late. (Plan gone wrong, city)
+- A lighthouse keeper finds out the light is there to keep something away, not to guide ships. (Spooky, island)
+- Two rival ice cream vans, and only one of them has a driver. (Rivalry, city)
