@@ -1,0 +1,51 @@
+VIDEOS WAITING FOR UPLOAD TO HUXVILLE: 3
+Settings for all: private and scheduled for the time given, category Entertainment, not made for kids.
+Skip a video if its publish time has passed or its title is already on the channel.
+
+========== VIDEO 1 ==========
+NUMBER: 005
+FILE: https://raw.githubusercontent.com/barbrsharrington-ui/in-this-town/handoff/3pm.mp4
+FILE SIZE: 40822656 bytes
+PUBLISH AT: Friday, December 18, 2026 at 3:00 PM Arizona time (2026-12-18T15:00:00-07:00)
+TITLE: In This Town, If You Sneeze on It, You Own It #shorts
+TAGS: in this town, storytime, animated story, 3d animation, funny story, shorts
+DESCRIPTION:
+I have never sneezed. Then he came for my duck. What would you sneeze on first?
+
+New story every day. Comment who should star in the next one!
+
+Original animated story and music. The narrator is an AI voice.
+
+#inthistown #storytime #animation #funnystory #shorts
+
+========== VIDEO 2 ==========
+NUMBER: 008
+FILE: https://raw.githubusercontent.com/barbrsharrington-ui/in-this-town/handoff/noon.mp4
+FILE SIZE: 33775865 bytes
+PUBLISH AT: Saturday, December 19, 2026 at 12:00 PM Arizona time (2026-12-19T12:00:00-07:00)
+TITLE: This Cow Is on Trial for Stealing the Moon #shorts
+TAGS: storytime, animated story, 3d animation, funny story, cow, court, shorts
+DESCRIPTION:
+Her lawyer has never won a case, because she keeps eating the evidence. The answer is in the very first shot. And who took the sun?
+
+New story every day. Comment who should star in the next one!
+
+Original animated story and music. The narrator is an AI voice.
+
+#inthistown #storytime #animation #funnystory #shorts
+
+========== VIDEO 3 ==========
+NUMBER: 007
+FILE: https://raw.githubusercontent.com/barbrsharrington-ui/in-this-town/handoff/6pm.mp4
+FILE SIZE: 38770289 bytes
+PUBLISH AT: Saturday, December 19, 2026 at 6:00 PM Arizona time (2026-12-19T18:00:00-07:00)
+TITLE: The Hill Behind Our Town Is Breathing #shorts
+TAGS: storytime, animated story, 3d animation, spooky story, mystery, funny story, shorts
+DESCRIPTION:
+Nobody is allowed to make a sound. Then the hill rolled over. Did you spot what was wrong with our clock?
+
+New story every day. Comment who should star in the next one!
+
+Original animated story and music. The narrator is an AI voice.
+
+#inthistown #storytime #animation #spookystory #shorts
