@@ -1,0 +1,562 @@
+{
+ "title": "This Cow Is on Trial for Stealing the Moon",
+ "narrator": "nico",
+ "music": "sneaky",
+ "twist": "objection",
+ "speed": 0.98,
+ "tail": 0.35,
+ "cap": {
+  "size": 80,
+  "color": "#e4f53c",
+  "keep": [
+   "Brenda",
+   "Linda",
+   "A",
+   "I",
+   "ORDER",
+   "GUILTY"
+  ]
+ },
+ "pop": [],
+ "music2": [
+  [
+   "epic",
+   "back+0",
+   "worth+0"
+  ]
+ ],
+ "mute": [
+  [
+   "quiet+0.2",
+   "guilty+0"
+  ],
+  [
+   "crunch+0",
+   "up+0"
+  ],
+  [
+   "dark+0",
+   "light+0"
+  ],
+  [
+   "ohno+0",
+   "run+0"
+  ]
+ ],
+ "sfx": [
+  [
+   "stamp",
+   "trial+0.05",
+   0.9
+  ],
+  [
+   "boing",
+   "gone+1.1",
+   0.8
+  ],
+  [
+   "whoosh",
+   "point+0.1",
+   0.5,
+   0.8
+  ],
+  [
+   "stamp",
+   "paper+0.15",
+   1
+  ],
+  [
+   "knock",
+   "jumped+0.1",
+   0.6
+  ],
+  [
+   "sparkle",
+   "linda+0.5",
+   0.5
+  ],
+  [
+   "fail",
+   "never+0.5",
+   0.5
+  ],
+  [
+   "drumroll",
+   "exhibit+0.1",
+   0.9,
+   0.5
+  ],
+  [
+   "crack",
+   "salt+0.05",
+   0.8
+  ],
+  [
+   "boom",
+   "order+0.02",
+   0.7
+  ],
+  [
+   "stamp",
+   "@order+0.02",
+   1.3
+  ],
+  [
+   "stamp",
+   "@order+0.3",
+   1.2
+  ],
+  [
+   "ding",
+   "pizza+0.2",
+   0.6
+  ],
+  [
+   "scratch",
+   "barn+0.05",
+   0.8
+  ],
+  [
+   "thud",
+   "@barn+0.1",
+   1
+  ],
+  [
+   "stamp",
+   "guilty+0.03",
+   1.4
+  ],
+  [
+   "stamp",
+   "guilty+0.3",
+   1.4
+  ],
+  [
+   "bubble",
+   "hungry+0.2",
+   0.9
+  ],
+  [
+   "crack",
+   "crunch+0.02",
+   1.4
+  ],
+  [
+   "ding",
+   "up+0.1",
+   0.5
+  ],
+  [
+   "creak",
+   "there+0.2",
+   0.7
+  ],
+  [
+   "magic",
+   "light+1.2",
+   0.7
+  ],
+  [
+   "riser",
+   "who+0.2",
+   1.2,
+   0.5
+  ],
+  [
+   "tick",
+   "ohno+0.1",
+   0.8
+  ],
+  [
+   "step",
+   "run+0.3",
+   1
+  ],
+  [
+   "step",
+   "run+0.55",
+   1
+  ],
+  [
+   "step",
+   "run+0.8",
+   1
+  ],
+  [
+   "step",
+   "run+1.05",
+   1
+  ],
+  [
+   "step",
+   "run+1.3",
+   1
+  ],
+  [
+   "riser",
+   "eyes+0.1",
+   1.1,
+   0.8
+  ],
+  [
+   "boing",
+   "fly+0.05",
+   1
+  ],
+  [
+   "boom",
+   "fly+0.1",
+   0.8
+  ],
+  [
+   "magic",
+   "fly+2.2",
+   0.9
+  ],
+  [
+   "cheer",
+   "fly+2.4",
+   1.8,
+   0.8
+  ],
+  [
+   "ding",
+   "piece+0.2",
+   0.5
+  ],
+  [
+   "bubble",
+   "worth+0.4",
+   0.5
+  ],
+  [
+   "boom",
+   "sun+0.6",
+   0.6
+  ],
+  [
+   "tick",
+   "end+0.3",
+   0.8
+  ]
+ ],
+ "shots": [
+  {
+   "id": "trial",
+   "lines": [
+    {
+     "t": "This cow is on trial for stealing the moon.",
+     "gap": 0.2
+    }
+   ]
+  },
+  {
+   "id": "me",
+   "lines": [
+    {
+     "t": "It wasn't me.",
+     "gap": 0.2,
+     "who": "mom"
+    }
+   ]
+  },
+  {
+   "id": "gone",
+   "lines": [
+    {
+     "t": "One night, it was just gone.",
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "id": "point",
+   "lines": [
+    {
+     "t": "And everybody pointed at Brenda.",
+     "gap": 0.12
+    }
+   ]
+  },
+  {
+   "id": "paper",
+   "lines": [
+    {
+     "t": "Because everybody knows what she did.",
+     "gap": 0.25
+    }
+   ]
+  },
+  {
+   "id": "jumped",
+   "lines": [
+    {
+     "t": "She jumped over it! She knows where it lives!",
+     "gap": 0.2,
+     "who": "lady"
+    }
+   ]
+  },
+  {
+   "id": "linda",
+   "lines": [
+    {
+     "t": "Her lawyer was a raccoon called Linda.",
+     "gap": 0.15
+    }
+   ]
+  },
+  {
+   "id": "never",
+   "lines": [
+    {
+     "t": "Linda had never won a case.",
+     "gap": 0.2
+    }
+   ]
+  },
+  {
+   "id": "exhibit",
+   "lines": [
+    {
+     "t": "Exhibit A! Where is Exhibit A?",
+     "gap": 0.3,
+     "who": "lady"
+    }
+   ]
+  },
+  {
+   "id": "salt",
+   "lines": [
+    {
+     "t": "It needed salt.",
+     "gap": 0.3,
+     "who": "zoe"
+    }
+   ]
+  },
+  {
+   "id": "judge",
+   "lines": [
+    {
+     "t": "And the judge was the smallest, loudest man in the city.",
+     "gap": 0.1
+    }
+   ]
+  },
+  {
+   "id": "order",
+   "lines": [
+    {
+     "t": "ORDER!",
+     "gap": 0.35,
+     "who": "deep",
+     "big": 1.5
+    }
+   ]
+  },
+  {
+   "id": "pizza",
+   "lines": [
+    {
+     "t": "One large pizza, please.",
+     "gap": 0.3,
+     "who": "zoe"
+    }
+   ]
+  },
+  {
+   "id": "did",
+   "lines": [
+    {
+     "t": "Brenda! Did you jump over the moon?",
+     "gap": 0.15,
+     "who": "deep"
+    }
+   ]
+  },
+  {
+   "id": "quiet",
+   "lines": [
+    {
+     "t": "The whole room went quiet.",
+     "gap": 0.45
+    }
+   ]
+  },
+  {
+   "id": "barn",
+   "lines": [
+    {
+     "t": "No. I fell off a barn.",
+     "gap": 0.12,
+     "who": "mom"
+    },
+    {
+     "t": "Somebody took a photo.",
+     "gap": 0.3,
+     "who": "mom"
+    }
+   ]
+  },
+  {
+   "id": "guilty",
+   "lines": [
+    {
+     "t": "GUILTY!",
+     "gap": 0.3,
+     "who": "deep",
+     "big": 1.5
+    }
+   ]
+  },
+  {
+   "id": "hungry",
+   "lines": [
+    {
+     "t": "But then, Linda got hungry again.",
+     "gap": 0.25
+    }
+   ]
+  },
+  {
+   "id": "crunch",
+   "lines": [
+    {
+     "t": "Objection. This lamp tastes like moon.",
+     "gap": 0.45,
+     "who": "zoe"
+    }
+   ]
+  },
+  {
+   "id": "up",
+   "lines": [
+    {
+     "t": "Everybody looked up.",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "id": "there",
+   "lines": [
+    {
+     "t": "It had been hanging there the whole time.",
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "id": "dark",
+   "lines": [
+    {
+     "t": "I'm scared of the dark.",
+     "gap": 0.4,
+     "who": "deep"
+    }
+   ]
+  },
+  {
+   "id": "light",
+   "lines": [
+    {
+     "t": "Nobody laughed. Brenda gave him her night light.",
+     "gap": 0.25
+    }
+   ]
+  },
+  {
+   "id": "back",
+   "lines": [
+    {
+     "t": "But somebody had to put the moon back.",
+     "gap": 0.12
+    }
+   ]
+  },
+  {
+   "id": "who",
+   "lines": [
+    {
+     "t": "Somebody who could jump.",
+     "gap": 0.4
+    }
+   ]
+  },
+  {
+   "id": "ohno",
+   "lines": [
+    {
+     "t": "Oh no.",
+     "gap": 0.25,
+     "who": "mom"
+    }
+   ]
+  },
+  {
+   "id": "run",
+   "lines": [
+    {
+     "t": "So Brenda took a very long run.",
+     "gap": 0.12
+    }
+   ]
+  },
+  {
+   "id": "eyes",
+   "lines": [
+    {
+     "t": "She closed her eyes.",
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "id": "fly",
+   "lines": [
+    {
+     "t": "And this time, she really jumped.",
+     "gap": 1.5
+    }
+   ]
+  },
+  {
+   "id": "piece",
+   "lines": [
+    {
+     "t": "That's why the moon sometimes has a piece missing.",
+     "gap": 0.2
+    }
+   ]
+  },
+  {
+   "id": "worth",
+   "lines": [
+    {
+     "t": "Worth it.",
+     "gap": 0.3,
+     "who": "zoe"
+    }
+   ]
+  },
+  {
+   "id": "sun",
+   "lines": [
+    {
+     "t": "The next morning, the sun was gone.",
+     "gap": 0.2
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "lines": [
+    {
+     "t": "And everybody looked at Brenda.",
+     "gap": 0.1
+    }
+   ]
+  }
+ ]
+}
