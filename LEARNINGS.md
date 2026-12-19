@@ -1,5 +1,5 @@
 # What the numbers say
-Read this before choosing a story. The 8:37 PM run updates it once a day. Last update: 2026-12-18, 8:50 PM Arizona.
+Read this before choosing a story. The 8:37 PM run updates it once a day. Last update: 2026-12-18, 8:40 PM Arizona.
 
 ## Use this now
 1. **The first 10 seconds decide.** In 001 about 40% of the watching is lost in the first fifth of the video, then the curve is almost flat. Shot one must show the strange thing at once, in motion, with the first words already being the hook. No name, no explanation and no slow shot in the first 5 seconds. Three surprises before second 10.
@@ -31,6 +31,7 @@ Three very different videos (002, moon, 006) stopped within 3 views of 1,070. Th
 Every new video tests ONE clear thing against the others. Write it here when claiming the episode, and the result when it is 48 hours old.
 | No. | What it tests | Result |
 |---|---|---|
+| 007 | the adventure style of 006 at about 60 seconds, spooky first line, last line runs straight into the first | open |
 | 006 | 89 seconds, 60 fast shots, hidden answer, nico voice | open |
 | 005 | 68 seconds, villain, catchphrase, end card | open |
 | 004 | 42 seconds, animal lead, job interview, ending that loops | open |
