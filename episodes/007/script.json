@@ -1,0 +1,734 @@
+{
+"title": "The Hill Behind Our Town Is Breathing",
+"narrator": "nico",
+"music": "sneaky",
+"twist": "stopped",
+"speed": 0.93,
+"tail": 0.35,
+"cap": {
+"size": 80,
+"color": "#e4f53c",
+"keep": [
+"Gary",
+"Dennis",
+"Keith",
+"I"
+]
+},
+"music2": [
+[
+"spooky",
+"stop+0",
+"crow+0"
+],
+[
+"epic",
+"eye+0",
+"again+0"
+]
+],
+"mute": [
+[
+"@stopped",
+"trees+0"
+],
+[
+"peep+0.8",
+"above+0"
+],
+[
+"crow+0",
+"eye+0"
+],
+[
+"again+0.3",
+"lie+0"
+]
+],
+"shots": [
+{
+"id": "wide",
+"lines": [
+{
+"t": "The hill behind our town is breathing.",
+"gap": 0.35
+}
+]
+},
+{
+"id": "shh",
+"lines": [
+{
+"t": "So nobody makes a sound.",
+"gap": 0.12
+}
+]
+},
+{
+"id": "dog",
+"lines": [
+{
+"t": "Our dogs whisper.",
+"gap": 0.1
+},
+{
+"t": "Bark.",
+"gap": 0.2,
+"who": "tiny",
+"sp": 0.9
+}
+]
+},
+{
+"id": "keith",
+"lines": [
+{
+"t": "Our school bell is a man called Keith.",
+"gap": 0.12
+},
+{
+"t": "Ding.",
+"gap": 0.25,
+"who": "old"
+}
+]
+},
+{
+"id": "band",
+"lines": [
+{
+"t": "The marching band plays pillows.",
+"gap": 0.12
+}
+]
+},
+{
+"id": "bus",
+"lines": [
+{
+"t": "And if you need to laugh, there's a bus.",
+"gap": 0.3
+}
+]
+},
+{
+"id": "gary",
+"lines": [
+{
+"t": "This is Gary. Gary is a rooster.",
+"gap": 0.3
+}
+]
+},
+{
+"id": "badly",
+"lines": [
+{
+"t": "It's going badly.",
+"gap": 0.3
+}
+]
+},
+{
+"id": "hold",
+"lines": [
+{
+"t": "Every morning he breathes in, and holds it.",
+"gap": 0.15
+}
+]
+},
+{
+"id": "dennis",
+"lines": [
+{
+"t": "His best friend Dennis guards the hill.",
+"gap": 0.12
+}
+]
+},
+{
+"id": "asleep",
+"lines": [
+{
+"t": "Dennis has never been awake.",
+"gap": 0.3
+}
+]
+},
+{
+"id": "clock",
+"lines": [
+{
+"t": "Only the town clock breaks the rule.",
+"gap": 0.1
+},
+{
+"t": "At seven, it starts to ring.",
+"gap": 0.05
+}
+]
+},
+{
+"id": "jump",
+"lines": [
+{
+"t": "So the mayor jumps on the button.",
+"gap": 0.35
+}
+]
+},
+{
+"id": "stop",
+"lines": [
+{
+"t": "Then last night, the breathing stopped.",
+"gap": 0.55
+}
+]
+},
+{
+"id": "trees",
+"lines": [
+{
+"t": "Five trees stood up.",
+"gap": 0.2
+},
+{
+"t": "They were not trees.",
+"gap": 0.3
+}
+]
+},
+{
+"id": "roll",
+"lines": [
+{
+"t": "And then it rolled over. Toward us.",
+"gap": 0.2
+}
+]
+},
+{
+"id": "run",
+"lines": [
+{
+"t": "Everybody ran. On tiptoe.",
+"gap": 0.2
+}
+]
+},
+{
+"id": "wake",
+"lines": [
+{
+"t": "We had to wake it up, so we screamed.",
+"gap": 0.1
+}
+]
+},
+{
+"id": "eek",
+"lines": [
+{
+"t": "But nobody remembered how.",
+"gap": 0.1
+},
+{
+"t": "Eek.",
+"gap": 0.2,
+"who": "tiny"
+}
+]
+},
+{
+"id": "keith2",
+"lines": [
+{
+"t": "Keith gave it everything.",
+"gap": 0.1
+},
+{
+"t": "Ding!",
+"gap": 0.25,
+"who": "old",
+"big": 1.5
+}
+]
+},
+{
+"id": "look",
+"lines": [
+{
+"t": "So everyone looked at Gary.",
+"gap": 0.3
+}
+]
+},
+{
+"id": "peep",
+"lines": [
+{
+"t": "He opened his beak, and out came a peep.",
+"gap": 0.45
+}
+]
+},
+{
+"id": "above",
+"lines": [
+{
+"t": "The hill was right above us.",
+"gap": 0.15
+}
+]
+},
+{
+"id": "awake",
+"lines": [
+{
+"t": "Then Dennis woke up.",
+"gap": 0.1
+},
+{
+"t": "Gary. Now.",
+"gap": 0.2,
+"who": "teen"
+}
+]
+},
+{
+"id": "crow",
+"lines": [
+{
+"t": "So Gary let it out.",
+"gap": 1.95
+}
+]
+},
+{
+"id": "eye",
+"lines": [
+{
+"t": "The hill opened one eye.",
+"gap": 0.3
+}
+]
+},
+{
+"id": "sits",
+"lines": [
+{
+"t": "Then it sat up, and looked at our clock.",
+"gap": 0.1
+},
+{
+"t": "Is that the time?",
+"gap": 0.2,
+"who": "giant",
+"big": 1.3
+}
+]
+},
+{
+"id": "alarm",
+"lines": [
+{
+"t": "It was never our clock.",
+"gap": 0.1
+},
+{
+"t": "It was his alarm.",
+"gap": 0.25
+}
+]
+},
+{
+"id": "bells",
+"lines": [
+{
+"t": "Two bells on top. One big red button.",
+"gap": 0.1
+},
+{
+"t": "We really should have noticed.",
+"gap": 0.25
+}
+]
+},
+{
+"id": "snooze",
+"lines": [
+{
+"t": "We had pressed snooze for three hundred years.",
+"gap": 0.2
+}
+]
+},
+{
+"id": "late",
+"lines": [
+{
+"t": "I am so late!",
+"gap": 0.1,
+"who": "giant",
+"big": 1.3
+}
+]
+},
+{
+"id": "shoe",
+"lines": [
+{
+"t": "He put on his shoes. One of them was our library.",
+"gap": 0.25
+}
+]
+},
+{
+"id": "thanks",
+"lines": [
+{
+"t": "He thanked Gary.",
+"gap": 0.2
+}
+]
+},
+{
+"id": "again",
+"lines": [
+{
+"t": "Then he checked the clock again.",
+"gap": 0.3
+}
+]
+},
+{
+"id": "five",
+"lines": [
+{
+"t": "Five more minutes.",
+"gap": 0.35,
+"who": "giant",
+"big": 1.4
+}
+]
+},
+{
+"id": "lie",
+"lines": [
+{
+"t": "And he lay back down.",
+"gap": 0.5
+}
+]
+},
+{
+"id": "end",
+"lines": [
+{
+"t": "So please, not a sound. Because...",
+"gap": 0.05
+}
+]
+}
+],
+"sfx": [
+[
+"breath",
+"wide+0.1",
+0.9
+],
+[
+"creak",
+"wide+0.8",
+0.5
+],
+[
+"pop",
+"shh+0.2",
+0.5
+],
+[
+"ding",
+"@ding+0",
+0.35
+],
+[
+"boing",
+"band+0.5",
+0.35
+],
+[
+"cheer",
+"@laugh",
+1.3,
+0.35
+],
+[
+"pop",
+"gary+0.05",
+0.6
+],
+[
+"inhale",
+"@breathes",
+0.9,
+0.7
+],
+[
+"pop",
+"@holds",
+0.8
+],
+[
+"breath",
+"dennis+0.2",
+0.6
+],
+[
+"alarm",
+"@ring",
+0.55
+],
+[
+"stamp",
+"@button",
+1.3
+],
+[
+"boing",
+"@button+0.05",
+0.5
+],
+[
+"creak",
+"trees+0.2",
+1
+],
+[
+"crack",
+"@trees",
+0.6
+],
+[
+"boom",
+"@not:0",
+0.7
+],
+[
+"creak",
+"roll+0",
+1.2
+],
+[
+"rain",
+"roll+0.2",
+1.6,
+0.8
+],
+[
+"thud",
+"@toward",
+1.4
+],
+[
+"thunder",
+"roll+0.1",
+0.7
+],
+[
+"tick",
+"run+0.5",
+0.8
+],
+[
+"tick",
+"run+0.75",
+0.8
+],
+[
+"tick",
+"run+1",
+0.8
+],
+[
+"tick",
+"run+1.25",
+0.8
+],
+[
+"ding",
+"@ding:1",
+1
+],
+[
+"gong",
+"@ding:1",
+0.4
+],
+[
+"scratch",
+"look+0.1",
+0.4
+],
+[
+"boing",
+"@peep",
+0.6
+],
+[
+"creak",
+"above+0.1",
+1.3
+],
+[
+"riser",
+"above+0",
+1.6,
+0.7
+],
+[
+"pop",
+"@woke",
+1
+],
+[
+"sparkle",
+"@woke",
+0.5
+],
+[
+"inhale",
+"crow+0.1",
+1.1,
+1.2
+],
+[
+"crow",
+"@out:1+0.3",
+2.2
+],
+[
+"boom",
+"@out:1+0.35",
+1
+],
+[
+"crack",
+"@out:1+1.0",
+1.2
+],
+[
+"thud",
+"eye+0.1",
+1
+],
+[
+"creak",
+"@eye",
+1
+],
+[
+"boom",
+"sits+0",
+1.1
+],
+[
+"rain",
+"sits+0.1",
+1.4,
+0.6
+],
+[
+"gong",
+"alarm+0.1",
+0.6
+],
+[
+"alarm",
+"@alarm",
+0.6
+],
+[
+"tick",
+"bells+0.2",
+1
+],
+[
+"tick",
+"@button:1",
+1.4
+],
+[
+"stamp",
+"snooze+0.3",
+1
+],
+[
+"stamp",
+"snooze+0.8",
+1
+],
+[
+"stamp",
+"snooze+1.3",
+1
+],
+[
+"boom",
+"late+0",
+0.9
+],
+[
+"thud",
+"@shoes",
+1.4
+],
+[
+"crack",
+"@library",
+0.9
+],
+[
+"pop",
+"thanks+0.7",
+0.8
+],
+[
+"sparkle",
+"thanks+0.7",
+0.6
+],
+[
+"tick",
+"again+0.5",
+1
+],
+[
+"tick",
+"again+1",
+1
+],
+[
+"breath",
+"lie+0.2",
+0.8
+],
+[
+"boom",
+"@down+0.36",
+1.3
+],
+[
+"thud",
+"@down+0.36",
+1.6
+],
+[
+"pop",
+"end+0.1",
+0.5
+]
+]
+}

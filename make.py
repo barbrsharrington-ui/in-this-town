@@ -101,7 +101,16 @@ def mix():
     def scratch():t=tt(.5);return .7*(f(N(t),3500)-f(N(t),600))*np.abs(np.sin(2*np.pi*(5*t+9*t*t)))*np.exp(-t*3)
     def laser():t=tt(.35);return .35*np.sin(2*np.pi*(1900*t-2300*t*t))*np.exp(-t*7)
     def magic():return np.pad(sparkle(),(0,int(.1*SR)))+np.pad(riser(.8),(0,int(.6*SR)))*.5
-    F=dict(inhale=inhale,sneeze=sneeze,megasneeze=megasneeze,stamp=stamp,quack=quack,scratch=scratch,honk=honk,boing=boing,sparkle=sparkle,fail=wahwah,drumroll=drumroll,cheer=cheer,gong=gong,knock=knock,laser=laser,magic=magic,thud=thud,crack=crack,whoosh=whoosh,pop=pop,beep=beep,ding=ding,rain=rain,thunder=thunder,splash=splash,bubble=bubble,creak=creak,tick=tick,step=step,boom=boom,riser=riser);fx=np.zeros(n+4*SR)
+    def breath(d=2.6):t=tt(d);x=N(t);return 2.2*(f(x,420)-f(x,90)*.6)*np.where(t<d*.45,np.sin(np.pi*t/(d*.45))**2,0)+2.8*f(x,260)*np.where(t>=d*.5,np.sin(np.pi*(t-d*.5)/(d*.5))**2,0)
+    def alarm(d=.75):t=tt(d);k=(t*22)%1;return .3*sum(np.sin(2*np.pi*h*t) for h in(1850,2210,3120))*np.exp(-k*3.2)*np.clip((d-t)*25,0,1)
+    def crow():
+        # cock-a-doodle-doo: a buzzy tone through moving vowel formants
+        P=[(0,.13,520,700,0),(.17,.1,640,760,0),(.3,.24,720,1010,1),(.57,.16,980,860,1),(.75,1.0,900,1180,2)];x=np.zeros(int(2.0*SR))
+        for a,d,p,q,k in P:
+            t=tt(d);u=t/d;h=p+(q-p)*np.sin(np.pi*np.minimum(1,u*1.15)/2);h=h*np.where((k==2)&(u>.6),1-.45*(u-.6)/.4*1.0,1)+14*np.sin(2*np.pi*27*t);ph=2*np.pi*np.cumsum(h)/SR;s=np.sin(ph)+.65*np.sin(2*ph)+.5*np.sin(3*ph)+.32*np.sin(4*ph)+.2*np.sin(5*ph)+.12*N(t);s=np.tanh(1.5*s);c=1500 if k<2 else 1150;s=.45*s+1.1*(f(s,c*1.5)-f(s,c*.6));y=s*np.minimum(1,t*55)*np.clip((d-t)*(14 if k<2 else 5),0,1);j=int(a*SR);x[j:j+len(y)]+=.5*y
+        for dl,gn in((.16,.3),(.31,.18)):q=int(dl*SR);x[q:]+=x[:-q]*gn
+        return x
+    F=dict(breath=breath,alarm=alarm,crow=crow,inhale=inhale,sneeze=sneeze,megasneeze=megasneeze,stamp=stamp,quack=quack,scratch=scratch,honk=honk,boing=boing,sparkle=sparkle,fail=wahwah,drumroll=drumroll,cheer=cheer,gong=gong,knock=knock,laser=laser,magic=magic,thud=thud,crack=crack,whoosh=whoosh,pop=pop,beep=beep,ding=ding,rain=rain,thunder=thunder,splash=splash,bubble=bubble,creak=creak,tick=tick,step=step,boom=boom,riser=riser);fx=np.zeros(n+4*SR)
     def add(x,t,a):
         i=int(max(0,t)*SR)
         if i<n:x=x[:len(fx)-i];fx[i:i+len(x)]+=a*x
