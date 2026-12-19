@@ -39,3 +39,5 @@ shake(u,when,strength) for hits · cut(u) whip-pan at the start of a shot · pos
 - `roll(r)` tilts the camera (0.05-0.09), good for villains.
 - In shots.js return `life:1` so townspeople walk on the pavements of the town set, and `quiet:[shot ids]` where the street must be empty. Return `mb:{id:2..4}` for motion blur in fast shots (costs render time).
 - The town is x -7..7 road, kerb things at 8-10, trees 13, houses 19, town hall at x=27 z=-36, bunting at z -14, -27, -58.
+- More sounds (007): breath (slow giant breathing), alarm (clock bells), crow (cock-a-doodle-doo). Gary the rooster, Dennis the owl guard and Keith the school bell are built in episodes/007/shots.js; copy them from there.
+- PL.motes only works in the door field. For drifting bits elsewhere copy `mot`/`motes` from episodes/007/shots.js.

@@ -17,6 +17,7 @@ Set name goes in `sets` in shots.js, for example `sets:{hook:'city'}`. `const X=
 | reef | sea floor with coral, kelp, fish, stone arch; call PL.swim(u) | sea |
 | desert | western street: saloon, bank, jail, store, cacti; call PL.tumble(u) | day, noon, dusk, moon |
 | door | field with a giant ten-storey door; PL.swing(angle), PL.vines(0..64), PL.other.visible (town behind it), PL.beam, PL.door2, PL.bell, PL.stall, PL.leaf.visible=false to film from inside the door | vivid, gold, deep, storm |
+| hill | small town at the foot of a patchwork hill that is a sleeping giant, alarm-clock tower on a night table at (-12.5,-18), shoe-shaped library at (15,-24). PL.breathe(u,strength) every frame, PL.roll(0..1) leans it over the town, PL.trees(up,curl,u) five pines that are fingers, PL.ring(u,on) shakes the clock, PL.button, PL.awake() swaps the hill for the sitting giant: PL.giant.position.y (-40 = only the head shows, 0 = sits), PL.head2 .lids(l,r) .look(x,y) .brow(angle,up) .jaw(0..1), PL.arms | gold, vivid, deep, storm, moon |
 | kitchen, night, bedroom, classroom, hall | indoor rooms at x=1000, 1100, 1200, 1300, 1400 | in, night, dark |
 
 New place: add a block to places.js the same way (own x, at least 1000 from the others), add its x to PX, draw it, look at it, then add a row here.
