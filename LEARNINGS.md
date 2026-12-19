@@ -31,6 +31,7 @@ Three very different videos (002, moon, 006) stopped within 3 views of 1,070. Th
 Every new video tests ONE clear thing against the others. Write it here when claiming the episode, and the result when it is 48 hours old.
 | No. | What it tests | Result |
 |---|---|---|
+| 010 | a talking machine as deadpan villain with a catchphrase ("nice try"), a number in the title, 61 seconds, last line threatens the viewer's own town square | open |
 | 009 | the first line is an order to the viewer and the last line talks about the viewer's own sweater; about 55 seconds, hidden answer, loop | open |
 | 008 | a court case with mostly dialogue jokes at 52 seconds, the answer hanging in plain sight from shot one, last line runs into the first | open |
 | 007 | the adventure style of 006 at about 60 seconds, spooky first line, last line runs straight into the first | open |
