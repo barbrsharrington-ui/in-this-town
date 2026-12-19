@@ -1,0 +1,956 @@
+{
+ "title": "This Ice Cream Has Been Stuck for 80 Years",
+ "narrator": "nico",
+ "music": "bouncy",
+ "twist": "shining",
+ "speed": 0.92,
+ "tail": 0.25,
+ "cap": {
+  "size": 80,
+  "color": "#e4f53c",
+  "keep": [
+   "Kevin",
+   "Monday",
+   "Pete",
+   "Uncle"
+  ]
+ },
+ "pop": [
+  "ice",
+  "cream",
+  "coin"
+ ],
+ "music2": [
+  [
+   "space",
+   "pack+0",
+   "coin+0"
+  ],
+  [
+   "epic",
+   "coin+0",
+   "raisins+0"
+  ]
+ ],
+ "mute": [
+  [
+   "rolled+0.9",
+   "spat+0"
+  ],
+  [
+   "wide+1.5",
+   "turn+0"
+  ],
+  [
+   "raisins+0",
+   "fall+0.9"
+  ]
+ ],
+ "sfx": [
+  [
+   "boing",
+   "hook+0.1",
+   0.6
+  ],
+  [
+   "sparkle",
+   "hook+0.9",
+   0.4
+  ],
+  [
+   "whoosh",
+   "big+0",
+   0.5,
+   0.8
+  ],
+  [
+   "boom",
+   "big+0.2",
+   0.6
+  ],
+  [
+   "step",
+   "slot+0.3",
+   0.8
+  ],
+  [
+   "ding",
+   "@coin",
+   0.6
+  ],
+  [
+   "tick",
+   "coins+0.1",
+   1
+  ],
+  [
+   "tick",
+   "coins+0.3",
+   1
+  ],
+  [
+   "tick",
+   "coins+0.5",
+   1
+  ],
+  [
+   "ding",
+   "coins+0.7",
+   0.5
+  ],
+  [
+   "tick",
+   "coins+0.9",
+   1
+  ],
+  [
+   "ding",
+   "coins+1.1",
+   0.5
+  ],
+  [
+   "fail",
+   "no1+0",
+   0.35
+  ],
+  [
+   "pop",
+   "no1+0.1",
+   1
+  ],
+  [
+   "crack",
+   "no1+0.15",
+   1
+  ],
+  [
+   "whoosh",
+   "no1+0.1",
+   0.7,
+   0.5
+  ],
+  [
+   "whoosh",
+   "pizza+0.5",
+   0.5,
+   0.5
+  ],
+  [
+   "pop",
+   "@nice:1",
+   1
+  ],
+  [
+   "splash",
+   "@nice:1+0.35",
+   0.6
+  ],
+  [
+   "step",
+   "pete+0.2",
+   0.8
+  ],
+  [
+   "step",
+   "pete+0.5",
+   0.8
+  ],
+  [
+   "pop",
+   "@nice:2",
+   1.2
+  ],
+  [
+   "whoosh",
+   "@nice:2",
+   0.8,
+   0.9
+  ],
+  [
+   "thud",
+   "@nice:2+0.9",
+   0.9
+  ],
+  [
+   "honk",
+   "kevin+0.3",
+   0.5
+  ],
+  [
+   "boing",
+   "kevin+0.05",
+   0.6
+  ],
+  [
+   "sparkle",
+   "promise+1.2",
+   0.4
+  ],
+  [
+   "fail",
+   "half+0.5",
+   0.5
+  ],
+  [
+   "sparkle",
+   "want+0.8",
+   0.5
+  ],
+  [
+   "pop",
+   "monday+0.1",
+   0.7
+  ],
+  [
+   "tick",
+   "forever+0.5",
+   1
+  ],
+  [
+   "tick",
+   "forever+1.0",
+   1
+  ],
+  [
+   "tick",
+   "forever+1.5",
+   1
+  ],
+  [
+   "tick",
+   "forever+2.0",
+   1
+  ],
+  [
+   "creak",
+   "home+0.2",
+   0.3
+  ],
+  [
+   "thud",
+   "build+0.2",
+   0.8
+  ],
+  [
+   "knock",
+   "build+0.9",
+   0.8
+  ],
+  [
+   "ding",
+   "pans+0.1",
+   0.7
+  ],
+  [
+   "thud",
+   "pans+0.1",
+   0.7
+  ],
+  [
+   "gong",
+   "bells+0.05",
+   0.6
+  ],
+  [
+   "pop",
+   "teeth+0.5",
+   1
+  ],
+  [
+   "sparkle",
+   "teeth+0.7",
+   0.5
+  ],
+  [
+   "creak",
+   "rolled+0.1",
+   0.7
+  ],
+  [
+   "boom",
+   "rolled+0.9",
+   0.9
+  ],
+  [
+   "thud",
+   "rolled+0.9",
+   1
+  ],
+  [
+   "beep",
+   "rolled+1.2",
+   0.5
+  ],
+  [
+   "beep",
+   "rolled+1.35",
+   0.5
+  ],
+  [
+   "boom",
+   "spat+0",
+   1
+  ],
+  [
+   "crack",
+   "spat+0.05",
+   1.2
+  ],
+  [
+   "whoosh",
+   "spat+0",
+   0.9,
+   0.8
+  ],
+  [
+   "thud",
+   "spat+0.9",
+   1
+  ],
+  [
+   "ding",
+   "@teeth:1",
+   0.8
+  ],
+  [
+   "thud",
+   "pack+0.4",
+   0.5
+  ],
+  [
+   "creak",
+   "bye+0.3",
+   0.3
+  ],
+  [
+   "sparkle",
+   "sun+1.4",
+   0.7
+  ],
+  [
+   "riser",
+   "sun+0.5",
+   0.4,
+   1.6
+  ],
+  [
+   "scratch",
+   "wipe+0.2",
+   0.6
+  ],
+  [
+   "scratch",
+   "wipe+0.6",
+   0.6
+  ],
+  [
+   "gong",
+   "gold+0.1",
+   0.5
+  ],
+  [
+   "sparkle",
+   "gold+0.3",
+   0.6
+  ],
+  [
+   "boom",
+   "coin+0",
+   1.2
+  ],
+  [
+   "cheer",
+   "coin+0.6",
+   0.6,
+   1.4
+  ],
+  [
+   "ding",
+   "under+0.2",
+   0.5
+  ],
+  [
+   "thud",
+   "roll+0",
+   1
+  ],
+  [
+   "boom",
+   "roll+0.6",
+   0.7
+  ],
+  [
+   "creak",
+   "roll+0.5",
+   0.6
+  ],
+  [
+   "whoosh",
+   "street+0",
+   0.9,
+   1
+  ],
+  [
+   "boom",
+   "street+0.2",
+   0.6
+  ],
+  [
+   "riser",
+   "what+0.1",
+   0.5,
+   1.2
+  ],
+  [
+   "boom",
+   "clunk+0.05",
+   1.3
+  ],
+  [
+   "thud",
+   "clunk+0.05",
+   1.2
+  ],
+  [
+   "ding",
+   "clunk+0.5",
+   0.9
+  ],
+  [
+   "drumroll",
+   "press+0",
+   0.5,
+   1.2
+  ],
+  [
+   "stamp",
+   "wide+0.1",
+   1
+  ],
+  [
+   "beep",
+   "wide+0.12",
+   0.7
+  ],
+  [
+   "beep",
+   "wide+0.2",
+   0.7
+  ],
+  [
+   "creak",
+   "turn+0.1",
+   0.8
+  ],
+  [
+   "creak",
+   "turn+0.7",
+   0.8
+  ],
+  [
+   "whoosh",
+   "turn+1.1",
+   0.7,
+   0.6
+  ],
+  [
+   "crack",
+   "raisins+0",
+   0.4
+  ],
+  [
+   "boing",
+   "raisins+0.1",
+   0.6
+  ],
+  [
+   "boom",
+   "fall+0.1",
+   1.4
+  ],
+  [
+   "thud",
+   "fall+0.1",
+   1.3
+  ],
+  [
+   "splash",
+   "water+0.3",
+   1
+  ],
+  [
+   "bubble",
+   "water+0.7",
+   0.6
+  ],
+  [
+   "splash",
+   "beach+0.1",
+   1
+  ],
+  [
+   "bubble",
+   "beach+0.5",
+   0.6
+  ],
+  [
+   "sparkle",
+   "still+0.6",
+   0.4
+  ],
+  [
+   "step",
+   "one+0.2",
+   0.8
+  ],
+  [
+   "step",
+   "one+0.5",
+   0.8
+  ],
+  [
+   "step",
+   "one+0.8",
+   0.8
+  ],
+  [
+   "knock",
+   "end+0.2",
+   0.6
+  ],
+  [
+   "creak",
+   "end+0.8",
+   0.5
+  ]
+ ],
+ "shots": [
+  {
+   "id": "hook",
+   "lines": [
+    {
+     "t": "This ice cream has been stuck for eighty years.",
+     "gap": 0.15
+    }
+   ]
+  },
+  {
+   "id": "big",
+   "lines": [
+    {
+     "t": "The machine is bigger than our town.",
+     "gap": 0.12
+    }
+   ]
+  },
+  {
+   "id": "slot",
+   "lines": [
+    {
+     "t": "It only takes one coin.",
+     "gap": 0.06
+    },
+    {
+     "t": "And the slot is as big as a house.",
+     "gap": 0.15
+    }
+   ]
+  },
+  {
+   "id": "coins",
+   "lines": [
+    {
+     "t": "We tried four thousand small ones.",
+     "gap": 0.2
+    }
+   ]
+  },
+  {
+   "id": "no1",
+   "lines": [
+    {
+     "t": "Nice try.",
+     "gap": 0.15,
+     "who": "robot"
+    }
+   ]
+  },
+  {
+   "id": "pizza",
+   "lines": [
+    {
+     "t": "We tried a pizza.",
+     "gap": 0.15
+    },
+    {
+     "t": "Nice try.",
+     "gap": 0.15,
+     "who": "robot"
+    }
+   ]
+  },
+  {
+   "id": "pete",
+   "lines": [
+    {
+     "t": "We tried Uncle Pete.",
+     "gap": 0.2
+    },
+    {
+     "t": "Nice try.",
+     "gap": 0.3,
+     "who": "robot"
+    }
+   ]
+  },
+  {
+   "id": "kevin",
+   "lines": [
+    {
+     "t": "This is Kevin.",
+     "gap": 0.08
+    }
+   ]
+  },
+  {
+   "id": "promise",
+   "lines": [
+    {
+     "t": "He moved here because they promised him a beach.",
+     "gap": 0.15
+    }
+   ]
+  },
+  {
+   "id": "half",
+   "lines": [
+    {
+     "t": "They were half right.",
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "id": "want",
+   "lines": [
+    {
+     "t": "All he wants is that ice cream.",
+     "gap": 0.15
+    }
+   ]
+  },
+  {
+   "id": "monday",
+   "lines": [
+    {
+     "t": "This is his snail, Monday.",
+     "gap": 0.06
+    }
+   ]
+  },
+  {
+   "id": "forever",
+   "lines": [
+    {
+     "t": "He is called Monday because he takes forever.",
+     "gap": 0.2
+    }
+   ]
+  },
+  {
+   "id": "cross",
+   "lines": [
+    {
+     "t": "Every morning, Monday starts crossing the town square.",
+     "gap": 0.1
+    }
+   ]
+  },
+  {
+   "id": "home",
+   "lines": [
+    {
+     "t": "Every night, Kevin carries him home.",
+     "gap": 0.2
+    }
+   ]
+  },
+  {
+   "id": "build",
+   "lines": [
+    {
+     "t": "So the whole town built a giant coin.",
+     "gap": 0.06
+    }
+   ]
+  },
+  {
+   "id": "pans",
+   "lines": [
+    {
+     "t": "Out of pans.",
+     "gap": 0.06
+    }
+   ]
+  },
+  {
+   "id": "bells",
+   "lines": [
+    {
+     "t": "And bells.",
+     "gap": 0.06
+    }
+   ]
+  },
+  {
+   "id": "teeth",
+   "lines": [
+    {
+     "t": "And grandma's gold teeth.",
+     "gap": 0.15
+    }
+   ]
+  },
+  {
+   "id": "rolled",
+   "lines": [
+    {
+     "t": "We rolled it in.",
+     "gap": 0.5
+    }
+   ]
+  },
+  {
+   "id": "think",
+   "lines": [
+    {
+     "t": "So close.",
+     "gap": 0.3,
+     "who": "robot"
+    },
+    {
+     "t": "Nice try.",
+     "gap": 0.1,
+     "who": "robot"
+    }
+   ]
+  },
+  {
+   "id": "spat",
+   "lines": [
+    {
+     "t": "It threw the pans back.",
+     "gap": 0.15
+    }
+   ]
+  },
+  {
+   "id": "kept",
+   "lines": [
+    {
+     "t": "It kept the teeth.",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "id": "pack",
+   "lines": [
+    {
+     "t": "So Kevin packed his bag.",
+     "gap": 0.15
+    }
+   ]
+  },
+  {
+   "id": "bye",
+   "lines": [
+    {
+     "t": "But Monday was still crossing the square.",
+     "gap": 0.25
+    }
+   ]
+  },
+  {
+   "id": "sun",
+   "lines": [
+    {
+     "t": "And when the sun came up, his line was shining.",
+     "gap": 0.2
+    }
+   ]
+  },
+  {
+   "id": "wipe",
+   "lines": [
+    {
+     "t": "Kevin rubbed off the dust.",
+     "gap": 0.1
+    }
+   ]
+  },
+  {
+   "id": "gold",
+   "lines": [
+    {
+     "t": "Under it was gold.",
+     "gap": 0.25
+    }
+   ]
+  },
+  {
+   "id": "coin",
+   "lines": [
+    {
+     "t": "Our town square was the coin!",
+     "gap": 0.3
+    }
+   ]
+  },
+  {
+   "id": "under",
+   "lines": [
+    {
+     "t": "It was there in the very first second of this video.",
+     "gap": 0.2
+    }
+   ]
+  },
+  {
+   "id": "roll",
+   "lines": [
+    {
+     "t": "So we rolled our own town square",
+     "gap": 0.01
+    }
+   ]
+  },
+  {
+   "id": "street",
+   "lines": [
+    {
+     "t": "down the main street.",
+     "gap": 0.1
+    }
+   ]
+  },
+  {
+   "id": "what",
+   "lines": [
+    {
+     "t": "Wait. What?",
+     "gap": 0.45,
+     "who": "robot",
+     "big": 1.2
+    }
+   ]
+  },
+  {
+   "id": "clunk",
+   "lines": [
+    {
+     "t": "Thank you. Please choose.",
+     "gap": 0.15,
+     "who": "robot"
+    }
+   ]
+  },
+  {
+   "id": "press",
+   "lines": [
+    {
+     "t": "So Kevin hit the button.",
+     "gap": 0.2
+    }
+   ]
+  },
+  {
+   "id": "wide",
+   "lines": [
+    {
+     "t": "But penguins have very wide hands.",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "lines": [
+    {
+     "t": "Enjoy your raisins.",
+     "gap": 0.2,
+     "who": "robot"
+    }
+   ]
+  },
+  {
+   "id": "raisins",
+   "lines": [
+    {
+     "t": "Raisins?",
+     "gap": 0.25,
+     "who": "kid",
+     "big": 1.5
+    }
+   ]
+  },
+  {
+   "id": "fall",
+   "lines": [
+    {
+     "t": "Eighty years.",
+     "gap": 0.3
+    },
+    {
+     "t": "For a box of raisins.",
+     "gap": 0.35
+    }
+   ]
+  },
+  {
+   "id": "water",
+   "lines": [
+    {
+     "t": "But under the coin, there was water.",
+     "gap": 0.12
+    }
+   ]
+  },
+  {
+   "id": "beach",
+   "lines": [
+    {
+     "t": "So Kevin finally got his beach.",
+     "gap": 0.25
+    }
+   ]
+  },
+  {
+   "id": "still",
+   "lines": [
+    {
+     "t": "We still want that ice cream, though.",
+     "gap": 0.1
+    }
+   ]
+  },
+  {
+   "id": "one",
+   "lines": [
+    {
+     "t": "We just need one more coin.",
+     "gap": 0.25
+    }
+   ]
+  },
+  {
+   "id": "end",
+   "lines": [
+    {
+     "t": "Nice town square you've got there.",
+     "gap": 0.1
+    }
+   ]
+  }
+ ]
+}
