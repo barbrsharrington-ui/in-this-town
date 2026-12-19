@@ -403,7 +403,7 @@
    "id": "guilty",
    "lines": [
     {
-     "t": "GUILTY!",
+     "t": "You are GUILTY!",
      "gap": 0.3,
      "who": "deep",
      "big": 1.5
