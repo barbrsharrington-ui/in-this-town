@@ -1,0 +1,802 @@
+{
+"title": "Something Huge Comes to Our Island Every Night",
+"narrator": "nico",
+"music": "spooky",
+"twist": "dark",
+"speed": 0.95,
+"tail": 0.12,
+"cap": {
+"size": 80,
+"color": "#e4f53c",
+"keep": [
+"Clive",
+"Doris",
+"Monday",
+"Tuesday",
+"Wednesday",
+"Thursday",
+"April"
+]
+},
+"music2": [
+[
+"sneaky",
+"never+0",
+"mon+0"
+],
+[
+"epic",
+"sat+0",
+"gift+0"
+],
+[
+"sneaky",
+"gift+0",
+"end+0"
+]
+],
+"mute": [
+[
+"@arrived",
+"hide+0"
+],
+[
+"d1+0",
+"oh+0"
+],
+[
+"@off:1",
+"sat+0"
+]
+],
+"shots": [
+{
+"id": "wide",
+"lines": [
+{
+"t": "Something huge comes to our island every night.",
+"gap": 0.12
+}
+]
+},
+{
+"id": "eyes",
+"lines": [
+{
+"t": "It has eyes like swimming pools.",
+"gap": 0.15
+}
+]
+},
+{
+"id": "one",
+"lines": [
+{
+"t": "It's only afraid of one thing.",
+"gap": 0.12
+}
+]
+},
+{
+"id": "beam",
+"lines": [
+{
+"t": "This light.",
+"gap": 0.15
+}
+]
+},
+{
+"id": "never",
+"lines": [
+{
+"t": "So we never turn it off.",
+"gap": 0.12
+}
+]
+},
+{
+"id": "shades",
+"lines": [
+{
+"t": "We sleep in sunglasses.",
+"gap": 0.1
+}
+]
+},
+{
+"id": "fish",
+"lines": [
+{
+"t": "Our fish have sunburn.",
+"gap": 0.25
+}
+]
+},
+{
+"id": "clive",
+"lines": [
+{
+"t": "This is Clive. He runs the light.",
+"gap": 0.1
+}
+]
+},
+{
+"id": "bear",
+"lines": [
+{
+"t": "Clive is a bear. He should be asleep until spring.",
+"gap": 0.2
+}
+]
+},
+{
+"id": "nap",
+"lines": [
+{
+"t": "He had a nap once.",
+"gap": 0.15
+},
+{
+"t": "He still talks about it.",
+"gap": 0.25
+}
+]
+},
+{
+"id": "doris",
+"lines": [
+{
+"t": "And this is Doris. She's a moth.",
+"gap": 0.1
+}
+]
+},
+{
+"id": "bonk",
+"lines": [
+{
+"t": "She does this.",
+"gap": 0.12
+},
+{
+"t": "Bonk.",
+"gap": 0.2,
+"who": "tiny"
+}
+]
+},
+{
+"id": "bonk2",
+"lines": [
+{
+"t": "All day.",
+"gap": 0.1
+},
+{
+"t": "Bonk.",
+"gap": 0.25,
+"who": "tiny"
+}
+]
+},
+{
+"id": "mon",
+"lines": [
+{
+"t": "On Monday, the thing came closer.",
+"gap": 0.12
+}
+]
+},
+{
+"id": "bigger",
+"lines": [
+{
+"t": "So we made the light bigger.",
+"gap": 0.12
+}
+]
+},
+{
+"id": "tue",
+"lines": [
+{
+"t": "On Tuesday, it came even closer.",
+"gap": 0.12
+}
+]
+},
+{
+"id": "bigger2",
+"lines": [
+{
+"t": "So we made it even bigger.",
+"gap": 0.12
+}
+]
+},
+{
+"id": "wed",
+"lines": [
+{
+"t": "On Wednesday, we used every lamp in town.",
+"gap": 0.06
+}
+]
+},
+{
+"id": "fridge",
+"lines": [
+{
+"t": "Even the one in the fridge.",
+"gap": 0.12
+}
+]
+},
+{
+"id": "space",
+"lines": [
+{
+"t": "You could see us from the moon.",
+"gap": 0.25
+}
+]
+},
+{
+"id": "thu",
+"lines": [
+{
+"t": "And on Thursday, it arrived.",
+"gap": 0.35
+}
+]
+},
+{
+"id": "hit",
+"lines": [
+{
+"t": "Bonk!",
+"gap": 0.35,
+"who": "thing",
+"big": 1.5
+}
+]
+},
+{
+"id": "hide",
+"lines": [
+{
+"t": "The mayor hid behind a smaller mayor.",
+"gap": 0.1
+}
+]
+},
+{
+"id": "more",
+"lines": [
+{
+"t": "More light!",
+"gap": 0.12,
+"who": "mayor"
+}
+]
+},
+{
+"id": "lever",
+"lines": [
+{
+"t": "Clive grabbed the biggest switch.",
+"gap": 0.1
+}
+]
+},
+{
+"id": "d1",
+"lines": [
+{
+"t": "Then he heard Doris.",
+"gap": 0.12
+},
+{
+"t": "Bonk.",
+"gap": 0.25,
+"who": "tiny"
+}
+]
+},
+{
+"id": "t1",
+"lines": [
+{
+"t": "Then he heard the thing.",
+"gap": 0.12
+},
+{
+"t": "Bonk!",
+"gap": 0.3,
+"who": "thing",
+"big": 1.5
+}
+]
+},
+{
+"id": "d2",
+"lines": [
+{
+"t": "Bonk.",
+"gap": 0.25,
+"who": "tiny"
+}
+]
+},
+{
+"id": "t2",
+"lines": [
+{
+"t": "Bonk!",
+"gap": 0.35,
+"who": "thing",
+"big": 1.5
+}
+]
+},
+{
+"id": "oh",
+"lines": [
+{
+"t": "Oh no.",
+"gap": 0.3,
+"who": "clive"
+}
+]
+},
+{
+"id": "off",
+"lines": [
+{
+"t": "And Clive turned off the light.",
+"gap": 0.7
+}
+]
+},
+{
+"id": "dark",
+"lines": [
+{
+"t": "It was dark, for the first time ever.",
+"gap": 0.25
+}
+]
+},
+{
+"id": "sat",
+"lines": [
+{
+"t": "And the huge thing sat down, very gently.",
+"gap": 0.3
+}
+]
+},
+{
+"id": "moth",
+"lines": [
+{
+"t": "It was a moth.",
+"gap": 0.3
+}
+]
+},
+{
+"id": "loved",
+"lines": [
+{
+"t": "It was never afraid of our light. It loved it.",
+"gap": 0.25
+}
+]
+},
+{
+"id": "mom",
+"lines": [
+{
+"t": "Doris! You are late for dinner!",
+"gap": 0.2,
+"who": "bigmom"
+}
+]
+},
+{
+"id": "hi",
+"lines": [
+{
+"t": "Hi, mom.",
+"gap": 0.25,
+"who": "tiny"
+}
+]
+},
+{
+"id": "sleep",
+"lines": [
+{
+"t": "Clive slept until April.",
+"gap": 0.25
+}
+]
+},
+{
+"id": "gift",
+"lines": [
+{
+"t": "And the light? We gave it to the island next door.",
+"gap": 0.2
+}
+]
+},
+{
+"id": "like",
+"lines": [
+{
+"t": "We don't like them.",
+"gap": 0.3
+}
+]
+},
+{
+"id": "end",
+"lines": [
+{
+"t": "Something huge comes to our island every night.",
+"gap": 0.05,
+"who": "pirate"
+}
+]
+}
+],
+"sfx": [
+[
+"boom",
+"wide+0.1",
+0.7
+],
+[
+"tick",
+"wide+0.5",
+0.9
+],
+[
+"breath",
+"wide+0.9",
+1.8,
+0.5
+],
+[
+"tick",
+"wide+1.6",
+0.9
+],
+[
+"boom",
+"eyes+0.15",
+0.9
+],
+[
+"splash",
+"eyes+0.5",
+0.4
+],
+[
+"riser",
+"one+0",
+1.3,
+0.5
+],
+[
+"ding",
+"beam+0",
+0.8
+],
+[
+"whoosh",
+"beam+0",
+0.6,
+0.8
+],
+[
+"tick",
+"never+0.3",
+0.5
+],
+[
+"pop",
+"shades+0.1",
+0.6
+],
+[
+"boing",
+"fish+0.1",
+0.6
+],
+[
+"splash",
+"fish+0.5",
+0.5
+],
+[
+"pop",
+"clive+0",
+0.6
+],
+[
+"creak",
+"clive+1",
+0.4
+],
+[
+"creak",
+"bear+0.6",
+0.5
+],
+[
+"sparkle",
+"nap+0.4",
+0.5
+],
+[
+"fail",
+"nap+1.3",
+0.35
+],
+[
+"pop",
+"doris+0",
+0.6
+],
+[
+"ding",
+"@bonk:0",
+0.7
+],
+[
+"tick",
+"@bonk:0",
+1.4
+],
+[
+"ding",
+"@bonk:1",
+0.7
+],
+[
+"tick",
+"@bonk:1",
+1.4
+],
+[
+"boom",
+"mon+0.1",
+0.8
+],
+[
+"thud",
+"bigger+0.2",
+0.8
+],
+[
+"ding",
+"bigger+0.7",
+0.8
+],
+[
+"boom",
+"tue+0.1",
+0.9
+],
+[
+"thud",
+"bigger2+0.1",
+0.8
+],
+[
+"ding",
+"bigger2+0.6",
+0.9
+],
+[
+"magic",
+"bigger2+0.6",
+0.6
+],
+[
+"step",
+"wed+0.2",
+0.6
+],
+[
+"step",
+"wed+0.6",
+0.6
+],
+[
+"step",
+"wed+1",
+0.6
+],
+[
+"pop",
+"fridge+0.4",
+0.8
+],
+[
+"beep",
+"space+0.2",
+0.7
+],
+[
+"sparkle",
+"space+0.5",
+0.6
+],
+[
+"riser",
+"thu+0.2",
+1.4,
+0.9
+],
+[
+"boom",
+"thu+0.3",
+0.8
+],
+[
+"thud",
+"@bonk:2",
+1.6
+],
+[
+"gong",
+"@bonk:2",
+1
+],
+[
+"crack",
+"@bonk:2+0.1",
+1
+],
+[
+"pop",
+"hide+0.2",
+0.6
+],
+[
+"boing",
+"@smaller",
+0.6
+],
+[
+"stamp",
+"more+0",
+0.6
+],
+[
+"creak",
+"lever+0.3",
+0.8
+],
+[
+"ding",
+"@bonk:3",
+0.7
+],
+[
+"tick",
+"@bonk:3",
+1.4
+],
+[
+"thud",
+"@bonk:4",
+1.6
+],
+[
+"gong",
+"@bonk:4",
+0.9
+],
+[
+"ding",
+"@bonk:5",
+0.7
+],
+[
+"tick",
+"@bonk:5",
+1.4
+],
+[
+"thud",
+"@bonk:6",
+1.6
+],
+[
+"gong",
+"@bonk:6",
+0.9
+],
+[
+"stamp",
+"@off:1",
+1.3
+],
+[
+"boom",
+"@off:1+0.1",
+0.8
+],
+[
+"breath",
+"sat+0.2",
+2,
+0.5
+],
+[
+"thud",
+"@down",
+0.9
+],
+[
+"sparkle",
+"moth+0.1",
+0.8
+],
+[
+"sparkle",
+"@loved",
+0.7
+],
+[
+"pop",
+"hi+0",
+0.6
+],
+[
+"breath",
+"sleep+0.1",
+1.6,
+0.5
+],
+[
+"whoosh",
+"gift+0.1",
+0.8,
+0.5
+],
+[
+"splash",
+"gift+1.2",
+0.5
+],
+[
+"ding",
+"like+0.2",
+0.6
+],
+[
+"boom",
+"end+0.1",
+0.7
+],
+[
+"tick",
+"end+0.5",
+0.9
+],
+[
+"tick",
+"end+1.6",
+0.9
+]
+]
+}
